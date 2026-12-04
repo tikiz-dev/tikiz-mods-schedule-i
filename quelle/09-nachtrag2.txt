@@ -1,0 +1,342 @@
+# Tikiz Deutsch für Schedule I: Funde aus dem dritten Testlauf (04.12.2026, Spielstand mit Kunden und Deals).
+
+## Treffpunkte, Verstecke, tote Briefkästen (stehen mitten im Satz, deshalb klein)
+#!fett an
+at the basketball court ⇒ am Basketballplatz
+at the grey building in the docks ⇒ am grauen Gebäude an den Docks
+at the north waterfront ⇒ am nördlichen Ufer
+at the residential park ⇒ im Park im Wohnviertel
+at the skate park ⇒ am Skatepark
+at the skatepark ⇒ am Skatepark
+behind taco ticklers ⇒ hinter Taco Ticklers
+behind the Church ⇒ hinter der Kirche
+behind the Crimson Canary ⇒ hinter dem Crimson Canary
+behind the auto shop ⇒ hinter der Autowerkstatt
+behind the bank ⇒ hinter der Bank
+behind the bus stop in the suburbs ⇒ hinter der Bushaltestelle in der Vorstadt
+behind the casino ⇒ hinter dem Casino
+behind the construction site ⇒ hinter der Baustelle
+behind the dealership ⇒ hinter dem Autohaus
+behind the diner ⇒ hinter dem Diner
+behind the downtown Gas-Mart ⇒ hinter dem Gas-Mart in Downtown
+behind the fire station ⇒ hinter der Feuerwache
+behind the gas station ⇒ hinter der Tankstelle
+behind the green house in the suburbs ⇒ hinter dem grünen Haus in der Vorstadt
+behind the medical practice ⇒ hinter der Arztpraxis
+behind the motel office ⇒ hinter dem Büro des Motels
+behind the pawn shop ⇒ hinter dem Pfandhaus
+behind the post office ⇒ hinter der Post
+behind the shipping containers near Sauerkraut Supreme ⇒ hinter den Containern bei Sauerkraut Supreme
+behind the supermarket ⇒ hinter dem Supermarkt
+behind the western Gas Mart ⇒ hinter dem westlichen Gas-Mart
+behind the western Gas-Mart ⇒ hinter dem westlichen Gas-Mart
+in front of the motel ⇒ vor dem Motel
+in the alleyway behind Slop Shop (the diner) ⇒ in der Gasse hinter dem Slop Shop (dem Diner)
+in the alleyway behind the grocery store ⇒ in der Gasse hinter dem Lebensmittelladen
+in the alleyway behind the laundromat ⇒ in der Gasse hinter dem Waschsalon
+in the alleyway behind top tattoo ⇒ in der Gasse hinter Top Tattoo
+in the alleyway next to HAM legal services ⇒ in der Gasse neben der Kanzlei HAM Legal
+in the central canal ⇒ im mittleren Kanal
+in the central canal near the car wash ⇒ im mittleren Kanal bei der Waschanlage
+in the gazebo in the residential park ⇒ im Pavillon im Park im Wohnviertel
+in the graveyard ⇒ auf dem Friedhof
+in the parking garage next to the casino ⇒ im Parkhaus neben dem Casino
+in the west construction site ⇒ auf der westlichen Baustelle
+next to the barbershop ⇒ neben dem Friseur
+next to the courthouse ⇒ neben dem Gericht
+next to the mayor's house ⇒ neben dem Haus des Bürgermeisters
+next to the medical center ⇒ neben der Klinik
+next to the statue in the west park ⇒ neben der Statue im Westpark
+on the east-exterior wall of Taco Ticklers ⇒ an der östlichen Außenwand von Taco Ticklers
+on the fountain outside town hall ⇒ am Brunnen vor dem Rathaus
+on the north exterior wall of the arcade ⇒ an der nördlichen Außenwand der Spielhalle
+on the pawn shop west wall ⇒ an der Westwand des Pfandhauses
+on the west face of the warehouse ⇒ an der Westseite des Lagerhauses
+on the west wharf ⇒ am westlichen Kai
+on the wharf near the french restaurant ⇒ am Kai beim französischen Restaurant
+on the wharf west of the warehouse ⇒ am Kai westlich des Lagerhauses
+outside apartment 2 of the western apartment block ⇒ vor Wohnung 2 im westlichen Wohnblock
+outside room #2 of the brown apartment block ⇒ vor Zimmer 2 im braunen Wohnblock
+outside the blue house ⇒ vor dem blauen Haus
+outside the brick warehouse at the docks ⇒ vor dem Backsteinlager an den Docks
+under the north end of the overpass ⇒ unter dem Nordende der Überführung
+under the west bridge ⇒ unter der Westbrücke
+underneath the south end of the overpass ⇒ unter dem Südende der Überführung
+behind Dan's Hardware ⇒ hinter Dan's Hardware
+behind Handy Hank's ⇒ hinter Handy Hank's
+behind Hyland gun range ⇒ hinter dem Schießstand von Hyland
+behind Randy's bait & tackle ⇒ hinter Randy's Bait & Tackle
+behind Sauerkraut Supreme pizzeria ⇒ hinter der Pizzeria Sauerkraut Supreme
+behind Thompson Construction ⇒ hinter Thompson Construction
+behind Thrifty threads ⇒ hinter Thrifty Threads
+next to Bud's bar ⇒ neben Bud's Bar
+#!fett aus
+
+## Schulden beim Lieferanten
+sr:"^You can pay off your debt by placing cash in my stash\. It's (.+)\.$" ⇒ Schulden zahlst du mit Bargeld in meinem Versteck. Es ist $1.
+sr:"^You owe (.+?)\s*(<color=[^>]+>.+?</color>)\. Insert cash and exit stash to pay off your debt$" ⇒ Du schuldest $1 $2. Leg Bargeld hinein und schließ das Versteck, um deine Schulden zu bezahlen
+
+## Antworten im Handy
+[Counter-offer] ⇒ [Gegenangebot]
+Yep ⇒ Jep
+Yep! ⇒ Jep!
+Click ⇒ Klick
+
+## Aufgaben mit Zähler
+r:"^Unlock 10 customers \((.+)\)$" ⇒ Schalte 10 Kunden frei ($1)
+r:"^Reach 10 customers \((.+)\)$" ⇒ Erreiche 10 Kunden ($1)
+r:"^Complete 3 deals \((.+)\)$" ⇒ Schließ 3 Deals ab ($1)
+r:"^Earn \$10,000 \((.+)\)$" ⇒ Verdiene 10.000 $ ($1)
+r:"^Set up 2 more grow tents \((.+)\)$" ⇒ Stell 2 weitere Growzelte auf ($1)
+r:"^Wait for the dead drop \((.+)\)$" ⇒ Warte auf den toten Briefkasten ($1)
+r:"^Waiting for players\.\.\. \((.+)\)$" ⇒ Warte auf Spieler ... ($1)
+r:"^Players \((.+)\)$" ⇒ Spieler ($1)
+r:"^Assigned Customers \((.+)\)$" ⇒ Zugewiesene Kunden ($1)
+r:"^Money laundering \((.+)\)$" ⇒ Geldwäsche ($1)
+r:"^Click and hold tap to fill \((.+)\)$" ⇒ Hahn gedrückt halten zum Füllen ($1)
+r:"^Push the plunger \((.+)\)$" ⇒ Kolben drücken ($1)
+sr:"^(.+) to harvest \((.+)\)$" ⇒ $1 zum Ernten ($2)
+sr:"^(.+) soil chunks to bury seed \((.+)\)$" ⇒ $1 auf die Erdklumpen, um den Samen zu vergraben ($2)
+sr:"^(.+) and hold over mushrooms to harvest \((.+)\)$" ⇒ $1 und über den Pilzen gedrückt halten zum Ernten ($2)
+
+## Ortsnamen (Anzeige beim Deal oben links, Karte)
+Basketball court ⇒ Basketballplatz
+Grey docks building ⇒ Graues Gebäude an den Docks
+North waterfront ⇒ Nördliches Ufer
+Residential park ⇒ Park im Wohnviertel
+Skate park ⇒ Skatepark
+Behind Bank ⇒ Hinter der Bank
+Behind bank ⇒ Hinter der Bank
+Behind Casino ⇒ Hinter dem Casino
+Behind the casino ⇒ Hinter dem Casino
+Behind Crimson Canary ⇒ Hinter dem Crimson Canary
+Behind the Crimson Canary ⇒ Hinter dem Crimson Canary
+Behind Gas-Mart ⇒ Hinter dem Gas-Mart
+Behind Handy Hank's ⇒ Hinter Handy Hank's
+Behind Hyland Range ⇒ Hinter dem Schießstand
+Behind Randy's bait & tackle ⇒ Hinter Randy's Bait & Tackle
+Behind Ray's Realty ⇒ Hinter Ray's Realty
+Behind Sauerkraut Supreme Pizzeria ⇒ Hinter der Pizzeria Sauerkraut Supreme
+Behind Taco Ticklers ⇒ Hinter Taco Ticklers
+Behind Thompson Construction ⇒ Hinter Thompson Construction
+Behind Thrifty Threads ⇒ Hinter Thrifty Threads
+Behind auto shop ⇒ Hinter der Autowerkstatt
+Behind the auto shop ⇒ Hinter der Autowerkstatt
+Behind diner ⇒ Hinter dem Diner
+Behind fire station ⇒ Hinter der Feuerwache
+Behind gas station ⇒ Hinter der Tankstelle
+Behind green house ⇒ Hinter dem grünen Haus
+Behind medical practice ⇒ Hinter der Arztpraxis
+Behind motel office ⇒ Hinter dem Büro des Motels
+Behind pawn shop ⇒ Hinter dem Pfandhaus
+Behind the Post Office ⇒ Hinter der Post
+Behind the construction site ⇒ Hinter der Baustelle
+Behind the dealership ⇒ Hinter dem Autohaus
+Behind the supermarket ⇒ Hinter dem Supermarkt
+Behind the western Gas Mart ⇒ Hinter dem westlichen Gas-Mart
+Shipping containers near Sauerkraut Supreme ⇒ Container bei Sauerkraut Supreme
+In front of motel ⇒ Vor dem Motel
+Alleyway behind Slop Shop ⇒ Gasse hinter dem Slop Shop
+Alleyway behind grocery store ⇒ Gasse hinter dem Lebensmittelladen
+Alleyway behind the laundromat ⇒ Gasse hinter dem Waschsalon
+Alleyway behind Top Tattoo ⇒ Gasse hinter Top Tattoo
+Alleyway next to HAM legal services ⇒ Gasse neben der Kanzlei HAM Legal
+Central canal ⇒ Mittlerer Kanal
+Gazebo ⇒ Pavillon
+Graveyard ⇒ Friedhof
+Next to parking garage ⇒ Neben dem Parkhaus
+Construction site ⇒ Baustelle
+In the west construction site ⇒ Auf der westlichen Baustelle
+Next to Bud's Bar ⇒ Neben Bud's Bar
+Next to barbershop ⇒ Neben dem Friseur
+Next to the courthouse ⇒ Neben dem Gericht
+Next to the mayor's house ⇒ Neben dem Haus des Bürgermeisters
+Next to Medical Center ⇒ Neben der Klinik
+Next to the statue in the west park ⇒ Neben der Statue im Westpark
+Next to the destroyed RV ⇒ Neben dem zerstörten Wohnmobil
+Taco Ticklers exterior wall ⇒ Außenwand von Taco Ticklers
+Town hall fountain ⇒ Brunnen vor dem Rathaus
+North arcade wall ⇒ Nordwand der Spielhalle
+Pawn shop west wall ⇒ Westwand des Pfandhauses
+Western wharf ⇒ Westlicher Kai
+Wharf near french restaurant ⇒ Kai beim französischen Restaurant
+West Warehouse Wharf ⇒ Kai westlich des Lagerhauses
+Brown apartment block ⇒ Brauner Wohnblock
+Outside brown apartment block room #2 ⇒ Vor Zimmer 2 im braunen Wohnblock
+Blue house ⇒ Blaues Haus
+Under the north end of the overpass ⇒ Unter dem Nordende der Überführung
+Under the west bridge ⇒ Unter der Westbrücke
+Under west bridge ⇒ Unter der Westbrücke
+South Overpass ⇒ Südende der Überführung
+Near skate park ⇒ Beim Skatepark
+Outside arcade ⇒ Vor der Spielhalle
+Outside cafe ⇒ Vor dem Café
+Outside caravan ⇒ Vor dem Wohnwagen
+Outside dealership ⇒ Vor dem Autohaus
+Outside parking garage ⇒ Vor dem Parkhaus
+Outside slop shop ⇒ Vor dem Slop Shop
+
+## Deal im Handy
+[Schedule Deal] ⇒ [Deal vereinbaren]
+sr:"^How about (.+) for (.+)\?$" ⇒ Und $1 für $2?
+
+## Kurze Antworten und Dialogzeilen, die in den Listen fehlten
+Actually, nevermind ⇒ Ach, vergiss es
+Alright... ⇒ Na gut ...
+Bye ⇒ Tschüss
+Go ahead ⇒ Nur zu
+No ⇒ Nein
+Ok ⇒ Ok
+Okay ⇒ Okay
+Probably ⇒ Wahrscheinlich
+Sure ⇒ Klar
+Thanks... ⇒ Danke ...
+Yes? ⇒ Ja?
+Piss off ⇒ Verpiss dich
+Deal ⇒ Abgemacht
+Empty ⇒ Leer
+[AGREE TO DEAL] ⇒ [DEAL ANNEHMEN]
+[REFUSE DEAL] ⇒ [DEAL ABLEHNEN]
+[Hand over RDX] ⇒ [RDX übergeben]
+[VIEW MORE OPTIONS] ⇒ [MEHR OPTIONEN]
+...and there you are - one bigass bomb. It's on a 45 second timer. Make sure you're not anywhere near it when it goes off. ⇒ ... und fertig: eine fette Bombe. Der Zünder steht auf 45 Sekunden. Sieh zu, dass du weit weg bist, wenn sie hochgeht.
+10-15g a few times a week. Once we know you're reliable, the quantity will increase. ⇒ 10 bis 15 g, ein paar Mal pro Woche. Sobald wir wissen, dass auf dich Verlass ist, wird es mehr.
+Botanist (planting, plant maintenance, harvesting) ⇒ Gärtner (pflanzen, pflegen, ernten)
+Chemist (chemistry station, lab oven, cauldron, mixing station) ⇒ Chemiker (Chemiestation, Laborofen, Kessel, Mischstation)
+Cleaner (picking up trash, emptying trash cans) ⇒ Putzkraft (Müll aufsammeln, Mülleimer leeren)
+Handler (packaging, moving items) ⇒ Packer (verpacken, Sachen transportieren)
+Buy 1x soil ⇒ Kauf 1x Erde
+Drive into town ⇒ Fahr in die Stadt
+Body search ⇒ Durchsuchung
+Buzz intercom ⇒ Klingeln
+Use trash can ⇒ Mülleimer benutzen
+Access delivery bay ⇒ Laderampe öffnen
+Delivery Bay ⇒ Laderampe
+Bag Trash ⇒ Müll eintüten
+Oscar says thanks ⇒ Oscar sagt danke
+Room 2 ⇒ Zimmer 2
+Room 3 ⇒ Zimmer 3
+Storage Unit #3 ⇒ Lagerraum 3
+This customer has High standards ⇒ Dieser Kunde hat hohe Ansprüche
+Special Customers Deal ⇒ Deal mit Sonderkunden
+Supplier Meeting ⇒ Treffen mit Lieferant
+Cocaine discovered ⇒ Kokain entdeckt
+Meth discovered ⇒ Meth entdeckt
+Are you sure you want to proceed? ⇒ Willst du wirklich fortfahren?
+Insert product + packaging into slots ⇒ Ware und Verpackung in die Fächer legen
+Insert product into packaging ⇒ Ware in die Verpackung füllen
+Removal locked! ⇒ Entfernen gesperrt!
+
+## Bausteine aus dem Spielcode (ungeprüft, nach dem Aufbau im Code geschrieben)
+sr:"^(.+) \(Owned\)$" ⇒ $1 (im Besitz)
+sr:"^(.+) \(Special Customer Leader\)$" ⇒ $1 (Anführer der Sonderkunden)
+sr:"^(.+) \(Special Customer\)$" ⇒ $1 (Sonderkunde)
+sr:"^Potential Customer\s+(.+)$" ⇒ Möglicher Kunde\n$1
+sr:"^Potential Dealer\s+(.+)$" ⇒ Möglicher Dealer\n$1
+sr:"^Supplier Meeting\s+\((.+)\)$" ⇒ Treffen mit Lieferant\n($1)
+sr:"^Owned Vehicle\s+\((.+)\)$" ⇒ Eigenes Fahrzeug\n($1)
+sr:"^You can now hire (<color=[^>]+>)(.+?)</color> as a dealer\.$" ⇒ Du kannst jetzt $1$2</color> als Dealer anheuern.
+sr:"^My friend (.+?) can hook you up with (.+?)\. I've passed your number on to them\.$" ⇒ $1 aus meinem Freundeskreis kann dir $2 besorgen. Ich hab deine Nummer weitergegeben.
+sr:"^Hey boss, just letting you know I've got (.+?)(?: cash)? ready for you to collect\.$" ⇒ Hey Boss, nur zur Info: Ich hab $1 für dich zum Abholen.
+sr:"^Insert a product here for (.+)$" ⇒ Leg hier Ware ein für $1
+sr:"^Insert product to offer to (.+)$" ⇒ Leg Ware ein als Angebot für $1
+r:"^Can't sleep before (.+)$" ⇒ Schlafen geht erst ab $1
+r:"^(.+) relationship required$" ⇒ Beziehung "$1" nötig
+r:"^'(.+)' relationship required$" ⇒ Beziehung "$1" nötig
+## Farbige Aufzählung (Lieblingswirkungen in der Kontakte-App) und Ausgangssperre
+r:"^CURFEW SOON\n(\d+) MINS?$" ⇒ BALD AUSGANGSSPERRE\nNOCH $1 MIN.
+Sure thing ⇒ Na klar
+
+## Begrüßungen und kurze Ausrufe der Figuren
+Heyo dog ⇒ Heyo, Digga
+Hi ⇒ Hi
+What? ⇒ Was?
+Hello ⇒ Hallo
+Hello! ⇒ Hallo!
+Afternoon! ⇒ Tag!
+Evening! ⇒ Abend!
+Morning! ⇒ Morgen!
+Good afternoon ⇒ Guten Tag
+Good evening ⇒ Guten Abend
+Good morning ⇒ Guten Morgen
+Hey ⇒ Hey
+Heyo ⇒ Heyo
+Hey there ⇒ Hey, du
+Evenin' bro ⇒ Abend, Bro
+Mornin' dude ⇒ Morgen, Alter
+'Sup ⇒ Was geht
+Hi dawg ⇒ Hi, Digga
+Whats up bro ⇒ Was geht, Bro
+HEY! ⇒ HEY!
+HEY!! ⇒ HEY!!
+SHIT! ⇒ SCHEISSE!
+Ow! ⇒ Au!
+Enough!! ⇒ Es reicht!!
+Stop! ⇒ Stopp!
+Yeah?? ⇒ Ja??
+Ready? ⇒ Bereit?
+Ready?? ⇒ Bereit??
+Finally ⇒ Endlich
+Finally... ⇒ Endlich ...
+Stand still. You're being searched ⇒ Stehen bleiben. Du wirst durchsucht
+You are being searched ⇒ Du wirst durchsucht
+Alright fine ⇒ Na schön
+Arghhh!!! ⇒ Arghhh!!!
+Oh ok ⇒ Oh, ok
+Ok then ⇒ Na dann
+Damn ⇒ Verdammt
+Damn bro ⇒ Verdammt, Bro
+Why not ⇒ Warum denn nicht
+Ok no problem ⇒ Ok, kein Problem
+Aight bro maybe next time ⇒ Alles klar, Bro, vielleicht nächstes Mal
+Ok fine ⇒ Ok, gut
+That sounds good ⇒ Klingt gut
+Oh alright ⇒ Oh, na gut
+Yes! ⇒ Ja!
+Yes!!! ⇒ Ja!!!
+Oh hell yeah ⇒ Oh, aber hallo
+Ok maybe next time ⇒ Ok, vielleicht nächstes Mal
+Sounds good homie ⇒ Klingt gut, Digga
+NO!!! Nevermind ⇒ NEIN!!! Vergiss es
+Nah bro. Nevermind ⇒ Nee, Bro. Vergiss es
+Thanks! ⇒ Danke!
+Oh thank god ⇒ Oh, Gott sei Dank
+Nevermind! ⇒ Vergiss es!
+Nvm dog ⇒ Egal, Digga
+TOO LONG!! Nevermind ⇒ ZU LANGE!! Vergiss es
+Nah nevermind man ⇒ Nee, vergiss es, Mann
+No thanks ⇒ Nein danke
+No thanks bro ⇒ Nein danke, Bro
+No! ⇒ Nein!
+No thanks mulatto ⇒ Nein danke, mein Lieber
+Goddammit!! ⇒ Verdammt noch mal!!
+Noooo... ⇒ Neeein ...
+Argh! That's nasty ⇒ Argh! Das ist eklig
+Yeah ok ⇒ Ja, ok
+Uh... no ⇒ Äh ... nein
+Excellent! ⇒ Ausgezeichnet!
+Legendary! ⇒ Legendär!
+ILY ⇒ HDL
+Weapons Thief ⇒ Waffendieb
+Stranger ⇒ Fremder
+sr:"^I've received (.+?) cash from you\. Your debt is now paid off\.$" ⇒ Hab $1 in bar bekommen. Deine Schulden sind bezahlt.
+sr:"^I've received (.+?) cash from you\. Your debt is now (.+?)\.$" ⇒ Hab $1 in bar bekommen. Deine Schulden: $2.
+
+## Klemmbrett und Bestellformular
+Select/Deselect ⇒ Auswählen/Abwählen
+Deselect All ⇒ Alles abwählen
+Toggle Heatmap ⇒ Heatmap an/aus
+Nothing selected ⇒ Nichts ausgewählt
+Select a destination ⇒ Ziel wählen
+Select a loading dock ⇒ Laderampe wählen
+Selected destination has no loading docks ⇒ Das gewählte Ziel hat keine Laderampe
+This delivery is waiting for loading dock ⇒ Diese Lieferung wartet auf eine freie Laderampe
+^Output will be automatically moved to the destination by the assigned chemist ⇒ ^Der zugewiesene Chemiker bringt die fertige Ware automatisch zum Ziel
+^Output will be automatically moved to the destination by the assigned botanist ⇒ ^Der zugewiesene Gärtner bringt die fertige Ware automatisch zum Ziel
+^Output will be automatically moved to the destination by the assigned packager ⇒ ^Der zugewiesene Packer bringt die fertige Ware automatisch zum Ziel
+^Harvested product will be automatically moved to the destination by the assigned botanist ⇒ ^Der zugewiesene Gärtner bringt die Ernte automatisch zum Ziel
+Collect Dead Drop ⇒ Toten Briefkasten leeren
+r:"^(\d+)h (\d+)m$" ⇒ $1 Std. $2 Min.
+sr:"^Manage (.+)$" ⇒ $1 verwalten
+sr:"^(\d+)x (.+)$" ⇒ $1x $2
+sr:"^(\d+x .+), (.+)$" ⇒ $1, $2

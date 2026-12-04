@@ -1,0 +1,633 @@
+# Tikiz Deutsch für Schedule I: Oberfläche, Menüs, Schilder
+# Format: Englisch ⇒ Deutsch (Zeilenumbruch als \n). Eigene Übersetzung, Quelle sind die Texte des Spiels 0.4.7f12.
+
+## Hauptmenü und Speichern
+Continue ⇒ Weiterspielen
+CONTINUE ⇒ WEITER
+New Game ⇒ Neues Spiel
+Settings ⇒ Einstellungen
+Credits ⇒ Mitwirkende
+Quit ⇒ Beenden
+Back ⇒ Zurück
+Multiplayer ⇒ Mehrspieler
+Invite Friends ⇒ Freunde einladen
+Join local as client ⇒ Lokal als Gast beitreten
+Loading... ⇒ Lädt...
+Select Save Slot ⇒ Speicherplatz wählen
+Last Played ⇒ Gespielt
+Created ⇒ Erstellt
+More than a year ago ⇒ Vor über einem Jahr
+Net worth ⇒ Vermögen
+Import ⇒ Importieren
+Import Save ⇒ Spielstand importieren
+Export ⇒ Exportieren
+Export successful! ⇒ Export erfolgreich!
+Export Player.log ⇒ Player.log exportieren
+Export Player-prev.log ⇒ Player-prev.log exportieren
+Are you sure you want to \noverwrite this save? ⇒ Willst du diesen Spielstand\nwirklich überschreiben?
+Are you sure? ⇒ Bist du sicher?
+Incompatible game version ⇒ Unpassende Spielversion
+Load Last Save ⇒ Letzten Spielstand laden
+Return to menu ⇒ Zurück zum Menü
+RETURN TO MENU ⇒ ZURÜCK ZUM MENÜ
+Resume ⇒ Fortsetzen
+PAUSED ⇒ PAUSE
+I'm Stuck ⇒ Ich stecke fest
+Respawn ⇒ Neu einsteigen
+Begin Game ⇒ Spiel starten
+Skip prologue ⇒ Prolog überspringen
+Skipping... ⇒ Wird übersprungen...
+Prologue ⇒ Prolog
+Not recommended for new players ⇒ Für neue Spieler nicht empfohlen
+Seeded Mixing ⇒ Mischungen nach Startwert
+Organisation ⇒ Organisation
+Organisation Name ⇒ Name der Organisation
+Organisation setup ⇒ Organisation gründen
+Specify a name for your organisation ⇒ Gib deiner Organisation einen Namen
+Enter name... ⇒ Name eingeben...
+Enter text... ⇒ Text eingeben...
+Enter price... ⇒ Preis eingeben...
+Name already in use ⇒ Name schon vergeben
+Progress is only saved when you sleep ⇒ Gespeichert wird nur, wenn du schläfst
+Auto Backup Saves ⇒ Auto-Sicherung
+Available in \nfull game ⇒ Nur in der\nVollversion
+Version ⇒ Version
+Soundtrack by ⇒ Musik von
+Voice Actors ⇒ Sprecher
+Created by  ⇒ Erstellt von
+Waiting for host... ⇒ Warte auf den Gastgeber...
+Waiting for player... ⇒ Warte auf Mitspieler...
+Action can only be performed by host ⇒ Das kann nur der Gastgeber
+Game settings can only be configured by the host ⇒ Die Spieleinstellungen kann nur der Gastgeber ändern
+You'll play the prologue in singleplayer\nand join your friends once complete. ⇒ Den Prolog spielst du allein,\ndanach stößt du zu deinen Freunden.
+Community Vote ⇒ Community-Abstimmung
+Click and hold an option to cast your vote ⇒ Klicke und halte eine Option, um abzustimmen
+What do you want to see in the next major Schedule I update? ⇒ Was wünschst du dir für das nächste große Update von Schedule I?
+ACTIVE ⇒ AKTIV
+CLOSED ⇒ GESCHLOSSEN
+Pre-release roadmap ⇒ Fahrplan bis zur Veröffentlichung
+TVGS does not condone the manufacturing, trade, or use of illegal drugs.\n\nThe production processes portrayed in this game are purely fictional and do not reflect reality. Do not attempt to follow these processes - you won't make drugs, but you could cause serious harm to yourself.\n\nPlease don't do drugs. ⇒ TVGS billigt weder die Herstellung noch den Handel oder Konsum illegaler Drogen.\n\nDie Herstellungsverfahren in diesem Spiel sind frei erfunden und haben nichts mit der Wirklichkeit zu tun. Versuch nicht, sie nachzumachen: Drogen kommen dabei nicht heraus, aber du könntest dich schwer verletzen.\n\nBitte nimm keine Drogen.
+This is a beta version of the game - save files may get corrupted. \nDon't load any saves that are important to you UNLESS you have a backup copy.\n\nYou can use the 'export' buttons above to create a backup copy of your save. ⇒ Das ist eine Beta-Version, Spielstände können kaputtgehen.\nLade keinen Spielstand, der dir wichtig ist, AUSSER du hast eine Sicherung.\n\nMit den Knöpfen "Exportieren" oben legst du eine Sicherung deines Spielstands an.
+Schedule I was unable to verify file write access; this might result in errors when saving. This is usually due to Windows blocking file writing permissions.\n\nIf saving still seems to be working fine, you can ignore this. ⇒ Schedule I konnte nicht prüfen, ob es Dateien schreiben darf. Das kann beim Speichern zu Fehlern führen. Meist blockiert Windows den Schreibzugriff.\n\nKlappt das Speichern trotzdem, kannst du diesen Hinweis ignorieren.
+File Permission Issue ⇒ Problem mit Dateirechten
+View fix instructions ⇒ Anleitung zur Behebung
+Warning ⇒ Warnung
+Error ⇒ Fehler
+
+## Einstellungen
+Game ⇒ Spiel
+Display ⇒ Anzeige
+Graphics ⇒ Grafik
+Audio ⇒ Ton
+Controls ⇒ Steuerung
+Gamepad ⇒ Gamepad
+Interface ⇒ Menütöne
+Interface Scale ⇒ UI-Größe
+Display Mode ⇒ Anzeigemodus
+Active Display ⇒ Bildschirm
+Resolution ⇒ Auflösung
+V-Sync ⇒ V-Sync
+Target Framerate ⇒ Ziel-Bildrate
+Anti-aliasing ⇒ Kantenglättung
+God Rays ⇒ Lichtstrahlen
+Brightness ⇒ Helligkeit
+Saturation ⇒ Sättigung
+FOV ⇒ Sichtfeld
+Camera Bobbing ⇒ Kamerawackeln
+Camera Sensitivity ⇒ Kameratempo
+Pointer Sensitivity ⇒ Zeigertempo
+Invert Y Axis ⇒ Y umkehren
+Sprint Mode ⇒ Sprintmodus
+Input Hints ⇒ Tastenhinweise
+Pause on focus lost ⇒ Pause ohne Fokus
+Master Volume ⇒ Gesamt
+Music ⇒ Musik
+SFX ⇒ Effekte
+Ambience ⇒ Umgebung
+Footsteps ⇒ Schritte
+Apply Settings ⇒ Übernehmen
+Keep settings? ⇒ Einstellungen behalten?
+Reverting in 30s ⇒ Wird in 30 s zurückgesetzt
+Revert ⇒ Zurücksetzen
+Restore Default ⇒ Standard
+Reset ⇒ Zurücksetzen
+Bindings ⇒ Tasten
+Press key... ⇒ Taste drücken...
+Forward ⇒ Vorwärts
+Backward ⇒ Rückwärts
+Left ⇒ Links
+Right ⇒ Rechts
+Jump ⇒ Springen
+Crouch ⇒ Ducken
+Sprint ⇒ Sprinten
+Interact ⇒ Benutzen
+Flashlight ⇒ Taschenlampe
+Flashlight / Headlight ⇒ Taschenlampe / Scheinwerfer
+Toggle Phone ⇒ Handy öffnen
+Journal Shortcut ⇒ Schnelltaste Journal
+Map Shortcut ⇒ Schnelltaste Karte
+Messages Shortcut ⇒ Schnelltaste Nachrichten
+Equip / Unequip ⇒ Ausrüsten / Ablegen
+Use/Drag/Attack ⇒ Aktion/Angriff
+Quick Move ⇒ Schnell verschieben
+Back / Cancel (Cannot be rebound) ⇒ Zurück / Abbrechen (fest belegt)
+Select (Cannot be rebound) ⇒ Auswählen (fest belegt)
+D-Pad/Up ⇒ Steuerkreuz oben
+D-Pad/Down ⇒ Steuerkreuz unten
+D-Pad/Left ⇒ Steuerkreuz links
+D-Pad/Right ⇒ Steuerkreuz rechts
+Left Stick Press ⇒ Linken Stick drücken
+Right Stick Press ⇒ Rechten Stick drücken
+Console ⇒ Konsole
+Console Commands ⇒ Konsolenbefehle
+View Commands ⇒ Befehle ansehen
+Command/Example Usage ⇒ Befehl/Beispiel
+Bug Report/Feedback ⇒ Fehler melden/Feedback
+Report Type ⇒ Art der Meldung
+Submit ⇒ Absenden
+Submit Feedback ⇒ Feedback absenden
+Submitting feedback... ⇒ Feedback wird gesendet...
+Submitted ⇒ Gesendet
+Thank you for your feedback! ⇒ Danke für dein Feedback!
+Include Save File? ⇒ Spielstand mitsenden?
+Include Screenshot? ⇒ Bildschirmfoto mitsenden?
+Basic system information will be sent with your report. ⇒ Mit deiner Meldung werden grundlegende Systemdaten gesendet.
+Low ⇒ Niedrig
+On ⇒ An
+None ⇒ Ohne
+Other ⇒ Sonstiges
+Unspecified ⇒ Nicht angegeben
+
+## Allgemeine Knöpfe
+ACCEPT ⇒ ANNEHMEN
+Accept the offer or counter ⇒ Nimm das Angebot an oder mach ein Gegenangebot
+Add ⇒ Hinzufügen
+Add New ⇒ Neu hinzufügen
+Add item... ⇒ Gegenstand hinzufügen...
+Add to Cart ⇒ In den Warenkorb
+All ⇒ Alle
+Amount ⇒ Menge
+Amount... ⇒ Menge...
+Amount: ⇒ Menge:
+Apply Color ⇒ Farbe übernehmen
+BEGIN ⇒ START
+BUY ⇒ KAUFEN
+CANCEL ⇒ ABBRECHEN
+Cancel ⇒ Abbrechen
+CLOSE ⇒ SCHLIESSEN
+Close ⇒ Schließen
+CONFIRM ⇒ BESTÄTIGEN
+Confirm ⇒ Bestätigen
+Clear ⇒ Leeren
+Complete ⇒ Abgeschlossen
+Decline ⇒ Ablehnen
+Discard ⇒ Verwerfen
+DONE ⇒ FERTIG
+Done ⇒ Fertig
+DROP ⇒ ABLEGEN
+ENTER ⇒ EINSTEIGEN
+Enter ⇒ Eintreten
+EXIT ⇒ VERLASSEN
+Failed ⇒ Fehlgeschlagen
+Finalize ⇒ Abschließen
+Leave ⇒ Gehen
+Nevermind ⇒ Schon gut
+Next ⇒ Weiter
+Previous ⇒ Zurück
+OR ⇒ ODER
+Purchase ⇒ Kaufen
+READY ⇒ BEREIT
+Rename ⇒ Umbenennen
+Reorder ⇒ Neu ordnen
+RESTART ⇒ NEUSTART
+Send ⇒ Senden
+Send Message ⇒ Nachricht senden
+START ⇒ START
+STOP ⇒ STOPP
+Success! ⇒ Geschafft!
+UNDO ⇒ RÜCKGÄNGIG
+UNKNOWN ⇒ UNBEKANNT
+Processing... ⇒ Wird verarbeitet...
+Please wait while we process the transaction ⇒ Bitte warte, die Buchung wird verarbeitet
+What would you like to do? ⇒ Was möchtest du tun?
+Press to Start ⇒ Zum Starten drücken
+Move to begin ⇒ Bewege dich, um zu beginnen
+Move to restart ⇒ Bewege dich für einen Neustart
+Relevant inputs are displayed in the bottom-left corner. ⇒ Die passenden Tasten stehen unten links.
+Hover a task to view details ⇒ Zeig auf eine Aufgabe für Einzelheiten
+Nothing to do for now... ⇒ Gerade nichts zu tun...
+
+## Zeit
+Morning ⇒ Morgen
+Afternoon ⇒ Mittag
+Night ⇒ Abend
+Late Night ⇒ Nacht
+Current Time ⇒ Uhrzeit
+6AM-12PM ⇒ 6–12 Uhr
+12PM-6PM ⇒ 12–18 Uhr
+6PM-12AM ⇒ 18–0 Uhr
+12AM-6AM ⇒ 0–6 Uhr
+4PM-5AM ⇒ 16–5 Uhr
+6PM-6AM ⇒ 18–6 Uhr
+6AM-6PM ⇒ 6–18 Uhr
+6AM-8PM ⇒ 6–20 Uhr
+24 hours ⇒ 24 Stunden
+MONDAY ⇒ MONTAG
+Time Remaining ⇒ Restzeit
+Waking up at ⇒ Aufwachen um
+Sleep ⇒ Schlafen
+It is 4AM - go to sleep to progress to tomorrow ⇒ Es ist 4 Uhr. Geh schlafen, damit der nächste Tag beginnt
+Police curfew in effect until 5AM ⇒ Ausgangssperre der Polizei bis 5 Uhr
+CURFEW ACTIVE\n8PM - 4AM ⇒ AUSGANGSSPERRE\n20–4 Uhr
+
+## Handy
+Phone ⇒ Handy
+Messages ⇒ Nachrichten
+Message ⇒ Nachricht
+MESSAGE ⇒ NACHRICHT
+New Message ⇒ Neue Nachricht
+Incoming Call ⇒ Eingehender Anruf
+Answer ⇒ Annehmen
+Journal ⇒ Journal
+Tasks ⇒ Aufgaben
+Task Details ⇒ Einzelheiten zur Aufgabe
+Tracked Quests ⇒ Verfolgte Aufträge
+Map ⇒ Karte
+Show on map ⇒ Auf der Karte zeigen
+Products ⇒ Produkte
+Product ⇒ Produkt
+Product Manager ⇒ Produktverwaltung
+Select a product to view details ⇒ Wähle ein Produkt für Einzelheiten
+Click a product to list/unlist it. Customers will only buy listed products. ⇒ Klicke ein Produkt an, um es anzubieten oder aus dem Angebot zu nehmen. Kunden kaufen nur, was du anbietest.
+List For Sale? ⇒ Zum Verkauf anbieten?
+Listed for sale ⇒ Im Angebot
+Not listed for sale ⇒ Nicht im Angebot
+You have not yet manufactured this product ⇒ Dieses Produkt hast du noch nicht hergestellt
+Favourite ⇒ Favorit
+Favourites ⇒ Favoriten
+Search products... ⇒ Produkte suchen...
+Asking Price ⇒ Dein Preis
+Price ⇒ Preis
+Price... ⇒ Preis...
+Base price: ⇒ Grundpreis:
+Fair Price: ⇒ Fairer Preis:
+Addictiveness ⇒ Suchtpotenzial
+Addiction ⇒ Abhängigkeit
+Effects ⇒ Wirkungen
+Effect ⇒ Wirkung
+Bonus Effects ⇒ Zusatzwirkungen
+Trending effects bonus: ⇒ Bonus für gefragte Wirkungen:
+Recipe ⇒ Rezept
+Recipe(s) ⇒ Rezept(e)
+Ingredient ⇒ Zutat
+Ingredients ⇒ Zutaten
+Mixer ⇒ Mischzutat
+Mixed ⇒ Gemischt
+Quality ⇒ Qualität
+Quantity ⇒ Anzahl
+Dealer ⇒ Dealer
+DEALER ⇒ DEALER
+Dealer Management ⇒ Dealerverwaltung
+You haven't recruited any dealers ⇒ Du hast noch keine Dealer angeworben
+Assign Customer ⇒ Kunden zuweisen
+Assigned Customers (0/8) ⇒ Zugewiesene Kunden (0/8)
+Customer ⇒ Kunde
+Relationship ⇒ Beziehung
+Friendly ⇒ Freundlich
+HOSTILE ⇒ FEINDLICH
+Satisfaction ⇒ Zufriedenheit
+Standards ⇒ Ansprüche
+Favourite Drug ⇒ Lieblingsdroge
+Favourite Drugs ⇒ Lieblingsdrogen
+Favourite Effects ⇒ Lieblingswirkungen
+Favourite Product ⇒ Lieblingsprodukt
+Their favourite drugs: ⇒ Ihre Lieblingsdrogen:
+Accepted Drugs ⇒ Nimmt an
+Most Purchased Product <color=#A0A0A0>(Weekly)</color> ⇒ Meistgekauftes Produkt <color=#A0A0A0>(Woche)</color>
+Total Spent <color=#A0A0A0>(Weekly)</color> ⇒ Ausgegeben <color=#A0A0A0>(Woche)</color>
+Unlock this customer by giving them a free sample. Use your map to see their approximate location. ⇒ Schalte diesen Kunden mit einer Gratisprobe frei. Auf der Karte siehst du, wo er sich ungefähr aufhält.
+SUPPLIER ⇒ LIEFERANT
+Supplier ⇒ Lieferant
+Supplies ⇒ Vorräte
+Request dead drop ⇒ Toten Briefkasten anfordern
+Current Debt ⇒ Aktuelle Schulden
+Debt ⇒ Schulden
+Past Orders ⇒ Frühere Bestellungen
+Active Orders ⇒ Laufende Bestellungen
+Saved Orders ⇒ Gespeicherte Bestellungen
+There are no active deliveries ⇒ Keine Lieferungen unterwegs
+There are no past deliveries ⇒ Noch keine Lieferungen
+Order Limit ⇒ Bestellgrenze
+Order Submitted ⇒ Bestellung abgeschickt
+Order Total ⇒ Bestellsumme
+Place Order ⇒ Bestellen
+Delivery Fee ⇒ Liefergebühr
+Delivery Time ⇒ Lieferzeit
+Destination ⇒ Ziel
+Loading Dock ⇒ Laderampe
+Loading Dock 2 ⇒ Laderampe 2
+Item Total ⇒ Warenwert
+Arrived ⇒ Angekommen
+Cart ⇒ Warenkorb
+Daily Buy Limit ⇒ Kaufgrenze pro Tag
+Item Limit ⇒ Stückgrenze
+
+## Deals
+Offer ⇒ Angebot
+Counter-offer ⇒ Gegenangebot
+Complete Deal ⇒ Deal abschließen
+Select Deal Time ⇒ Zeit für den Deal wählen
+You can complete the deal any time within the window ⇒ Du kannst den Deal jederzeit im Zeitfenster abschließen
+Customer Receives ⇒ Der Kunde bekommt
+You Receive ⇒ Du bekommst
+You ⇒ Du
+Place the expected products here. ⇒ Leg die gewünschte Ware hier hinein.
+Incorrect Product Type ⇒ Falsches Produkt
+100% chance of success ⇒ 100 % Erfolgschance
+Pickpocket ⇒ Taschendiebstahl
+Stop the arrow in the green area to unlock item ⇒ Halte den Pfeil im grünen Bereich an, um den Gegenstand zu bekommen
+
+## Tagesbilanz
+Summary ⇒ Bilanz
+Products Sold ⇒ Verkaufte Produkte
+Player Earnings ⇒ Deine Einnahmen
+Dealer Earnings ⇒ Einnahmen der Dealer
+XP Earned ⇒ Erhaltene XP
+LEVEL UP! ⇒ AUFSTIEG!
+NEW REGION UNLOCKED! ⇒ NEUE REGION FREI!
+Unlock next region ⇒ Nächste Region freischalten
+Region Unavailable ⇒ Region nicht verfügbar
+New Mix Discovered! ⇒ Neue Mischung entdeckt!
+Create New Mix ⇒ Neue Mischung erstellen
+This mix is already known!\nUse mixing station to create this mix. ⇒ Diese Mischung kennst du schon!\nStell sie an der Mischstation her.
+Mixing in progress... ⇒ Mischt gerade...
+NOW AVAILABLE ⇒ JETZT ERHÄLTLICH
+While working with the cartel ⇒ Solange du mit dem Kartell arbeitest
+Cartel Influence in Northtown ⇒ Einfluss des Kartells in Northtown
+Calling off the agreement with the Benzies is irreversible. \n\nThey will immediately become hostile towards you. ⇒ Die Abmachung mit den Benzies aufzukündigen lässt sich nicht rückgängig machen.\n\nSie sind dir danach sofort feindlich gesinnt.
+
+## Polizei
+WANTED ⇒ GESUCHT
+WANTED DEAD OR ALIVE ⇒ GESUCHT: TOT ODER LEBENDIG
+INVESTIGATING ⇒ ERMITTLUNG
+UNDER ARREST ⇒ FESTGENOMMEN
+BUSTED ⇒ ERWISCHT
+BODY SEARCH ⇒ DURCHSUCHUNG
+Body Search ⇒ Durchsuchung
+Cuffing... ⇒ Handschellen...
+Speed Up Search ⇒ Durchsuchung beschleunigen
+Click and hold items to conceal ⇒ Klicke und halte Gegenstände, um sie zu verstecken
+The officer will search your inventory from <color=#62BDFF>left to right</color>.\n\n<color=#62BDFF>Click and hold</color> an item to <color=#62BDFF>conceal</color> it. You can only conceal one item at a time. ⇒ Der Polizist durchsucht dein Inventar von <color=#62BDFF>links nach rechts</color>.\n\n<color=#62BDFF>Klicke und halte</color> einen Gegenstand, um ihn zu <color=#62BDFF>verstecken</color>. Du kannst immer nur einen verstecken.
+The officer will search your inventory from <color=#62BDFF>left to right</color>.\n\n<color=#62BDFF>Press and hold</color> an item to <color=#62BDFF>conceal</color> it. You can only conceal one item at a time. ⇒ Der Polizist durchsucht dein Inventar von <color=#62BDFF>links nach rechts</color>.\n\n<color=#62BDFF>Drücke und halte</color> einen Gegenstand, um ihn zu <color=#62BDFF>verstecken</color>. Du kannst immer nur einen verstecken.
+Click and hold<color=#62BDFF> right mouse button</color> over an object to pick it up. ⇒ Halte die<color=#62BDFF> rechte Maustaste</color> über einem Objekt gedrückt, um es aufzuheben.
+Picking Objects Up ⇒ Objekte aufheben
+Pick Up ⇒ Aufheben
+Pick up ⇒ Aufheben
+
+## Geld
+Cash ⇒ Bargeld
+Online Balance ⇒ Kontostand
+Online balance only ⇒ Nur per Konto
+DEPOSIT ⇒ EINZAHLEN
+WITHDRAW ⇒ ABHEBEN
+Select amount to deposit/withdraw ⇒ Betrag zum Einzahlen oder Abheben wählen
+Weekly Deposit Limit ⇒ Einzahlgrenze pro Woche
+Launder ⇒ Waschen
+New Laundering Operation ⇒ Neue Geldwäsche
+No Active Laundering Operations ⇒ Keine laufende Geldwäsche
+All Active Laundering Operations ⇒ Alle laufenden Geldwäschen
+You need at least $10 in cash to begin laundering ⇒ Du brauchst mindestens $10 Bargeld für eine Geldwäsche
+Business Management ⇒ Geschäftsverwaltung
+Business ⇒ Geschäft
+Businesses for sale ⇒ Geschäfte zu verkaufen
+Properties for sale ⇒ Immobilien zu verkaufen
+Property ⇒ Immobilie
+Owned ⇒ In deinem Besitz
+Current total ⇒ Aktuelle Summe
+
+## Mitarbeiter und Verwaltung
+Employees ⇒ Mitarbeiter
+Botanist ⇒ Gärtner
+Botanists ⇒ Gärtner
+Chemists ⇒ Chemiker
+Cleaners ⇒ Putzkräfte
+Handlers ⇒ Packer
+Daily wage: ⇒ Tageslohn:
+Locker ⇒ Spind
+Assigned ⇒ Zugewiesen
+Assigned Stations ⇒ Zugewiesene Stationen
+Assigned Packaging Stations ⇒ Zugewiesene Verpackungsstationen
+Assigned Trash Cans ⇒ Zugewiesene Mülleimer
+Routes ⇒ Routen
+Source ⇒ Quelle
+Station ⇒ Station
+Storage ⇒ Lager
+Select an object or employee to manage it ⇒ Wähle ein Objekt oder einen Mitarbeiter zum Verwalten
+Select seed ⇒ Samen wählen
+Any required materials will be automatically retrieved from here ⇒ Benötigtes Material wird automatisch von hier geholt
+Cannot be multi-edited ⇒ Lässt sich nicht für mehrere zugleich ändern
+Different object types can't be multi-edited ⇒ Verschiedene Objektarten lassen sich nicht zugleich ändern
+Multi-editing not supported ⇒ Mehrfachbearbeitung nicht möglich
+Select a single instance to use this ⇒ Wähle dafür ein einzelnes Objekt
+Apply to siblings ⇒ Auf gleichartige anwenden
+Filter ⇒ Filter
+Configure Filter ⇒ Filter einstellen
+Clear filter ⇒ Filter leeren
+Copy filter ⇒ Filter kopieren
+Paste filter ⇒ Filter einfügen
+Allowed Items ⇒ Erlaubte Gegenstände
+Allowed Quality ⇒ Erlaubte Qualität
+Target Quality ⇒ Zielqualität
+Blacklist ⇒ Sperrliste
+Choose who to summon ⇒ Wen willst du rufen?
+• Package product\n\n• Transport items\n  between stations,\n  storage racks,\n  loading bays, etc. ⇒ • Ware verpacken\n\n• Dinge zwischen\n  Stationen, Regalen,\n  Laderampen usw.\n  transportieren
+• Pick up trash\n\n• Bag full trash \n  cans\n\n• Dispose of full \n  trash bags ⇒ • Müll aufsammeln\n\n• Volle Mülleimer\n  in Säcke packen\n\n• Volle Müllsäcke\n  entsorgen
+• Sow seeds\n\n• Water plants\n\n• Apply additives\n\n• Harvest plants\n\n• Use drying racks ⇒ • Samen säen\n\n• Pflanzen gießen\n\n• Zusätze geben\n\n• Pflanzen ernten\n\n• Trockengestelle nutzen
+• Use chemistry \n  stations\n\n• Use lab ovens\n\n• Use cauldrons\n\n• Use mixing stations ⇒ • Chemiestationen\n  bedienen\n\n• Laboröfen bedienen\n\n• Kessel bedienen\n\n• Mischstationen bedienen
+
+## Stationen
+Mixing Station ⇒ Mischstation
+Packaging Station ⇒ Verpackungsstation
+Chemistry Station ⇒ Chemiestation
+Lab Oven ⇒ Laborofen
+Cauldron ⇒ Kessel
+Drying Rack ⇒ Trockengestell
+Brick Press ⇒ Blockpresse
+Mushroom Bed ⇒ Pilzbeet
+Mushroom Spawn Station ⇒ Pilzbrutstation
+Mushroom \nSpawn Station ⇒ Pilzbrut-\nstation
+Pot ⇒ Topf
+PACKAGE ⇒ VERPACKEN
+UNPACKAGE ⇒ AUSPACKEN
+Packaging ⇒ Verpackung
+COOK ⇒ KOCHEN
+DRY ⇒ TROCKNEN
+PUSH ⇒ PRESSEN
+Input ⇒ Eingang
+Output ⇒ Ausgang
+Insert product ⇒ Ware einlegen
+Insert product and mixing ingredient ⇒ Ware und Mischzutat einlegen
+Insert \nmixer ⇒ Mischzutat\neinlegen
+Insert \nweed ⇒ Gras\neinlegen
+Insert Trash ⇒ Müll einwerfen
+Insert bud/leaf into input and press 'dry' ⇒ Blüte oder Blatt einlegen und "Trocknen" drücken
+Insert items for appraisal (legal items only) ⇒ Gegenstände zum Schätzen einlegen (nur legale)
+Invalid \ningredient ⇒ Ungültige\nZutat
+Drag packaging + product into slots ⇒ Zieh Verpackung und Ware in die Fächer
+Ingredients and packaging ⇒ Zutaten und Verpackung
+No Recipe Specified ⇒ Kein Rezept gewählt
+NEEDS WATER ⇒ BRAUCHT WASSER
+Open Hatch ⇒ Klappe öffnen
+Load Into Vehicle ⇒ Ins Fahrzeug laden
+Move All ⇒ Alles verschieben
+Move Half ⇒ Hälfte verschieben
+Move Custom Amount ⇒ Eigene Menge verschieben
+Modify Amount ⇒ Menge ändern
+No Items in inventory ⇒ Keine Gegenstände im Inventar
+Repaint Vehicle ⇒ Fahrzeug umlackieren
+Repaint vehicle ⇒ Fahrzeug umlackieren
+This is the vehicle you last drove. \nMust be within 20 meters. ⇒ Das ist das Fahrzeug, das du zuletzt gefahren hast.\nEs muss höchstens 20 Meter entfernt sein.
+Choose Color ⇒ Farbe wählen
+Finalize Graffiti? ⇒ Graffiti fertigstellen?
+1x Spray Paint will be used.\n\nYou won't be able to edit your graffiti later. ⇒ Das kostet 1 Sprühdose.\n\nSpäter kannst du dein Graffiti nicht mehr ändern.
+
+## Figur
+Customize Appearance ⇒ Aussehen anpassen
+Confirm appearance? ⇒ Aussehen bestätigen?
+View Avatar ⇒ Figur ansehen
+Character ⇒ Figur
+Gender ⇒ Geschlecht
+Male ⇒ Männlich
+Female ⇒ Weiblich
+Weight ⇒ Gewicht
+Skin Color ⇒ Hautfarbe
+Hair ⇒ Haare
+Hair Color ⇒ Haarfarbe
+Facial Hair ⇒ Bart
+Facial Details ⇒ Gesichtsdetails
+Facial Detail Intensity ⇒ Detailstärke
+Face ⇒ Gesicht
+Head ⇒ Kopf
+Neck ⇒ Hals
+Eyes ⇒ Augen
+Eyeball Color ⇒ Augenfarbe
+Pupil Dilation ⇒ Pupillengröße
+Upper Eyelid Resting Position ⇒ Oberlid in Ruhe
+Lower Eyelid Resting Position ⇒ Unterlid in Ruhe
+Eyebrow Scale ⇒ Augenbrauengröße
+Eyebrow Thickness ⇒ Augenbrauendicke
+Eyebrow Resting Height ⇒ Augenbrauenhöhe
+Eyebrow Resting Angle ⇒ Augenbrauenwinkel
+Hands ⇒ Hände
+Waist ⇒ Hüfte
+Feet ⇒ Füße
+Shoes ⇒ Schuhe
+Outerwear ⇒ Oberbekleidung
+Top ⇒ Oberteil
+Bottom ⇒ Hose
+Color ⇒ Farbe
+Hue ⇒ Farbton
+
+## Casino und Automaten
+Blackjack ⇒ Blackjack
+BLACKJACK! ⇒ BLACKJACK!
+BUST! ⇒ ÜBERKAUFT!
+Hit ⇒ Karte
+Stand ⇒ Halten
+Bet Amount ⇒ Einsatz
+BET MULTIPLIER ⇒ EINSATZ-FAKTOR
+Get as close as possible to 21 without going bust. ⇒ Komm so nah wie möglich an 21, ohne dich zu überkaufen.
+Select amount to bet, then press 'ready' ⇒ Einsatz wählen, dann "Bereit" drücken
+Ride the Bus ⇒ Ride the Bus
+Predict the next card to multiply your winnings! ⇒ Sag die nächste Karte voraus und vervielfache deinen Gewinn!
+What will the next card be? ⇒ Welche Karte kommt als Nächste?
+Forfeit and collect $10,000 ⇒ Aufhören und $10.000 mitnehmen
+CORRECT! ⇒ RICHTIG!
+BETTER LUCK NEXT TIME... ⇒ BEIM NÄCHSTEN MAL MEHR GLÜCK...
+WIN! ⇒ GEWINN!
+BIG WIN! ⇒ GROSSER GEWINN!
+MASSIVE WIN! ⇒ RIESENGEWINN!
+JACKPOT! ⇒ JACKPOT!
+YOU WIN! ⇒ GEWONNEN!
+GAME OVER! ⇒ SPIEL VORBEI!
+HIGH SCORE ⇒ REKORD
+SCORE ⇒ PUNKTE
+I'M DONE ⇒ ICH HÖRE AUF
+Arcade ⇒ Spielhalle
+
+## Orte auf der Karte (Eigennamen bleiben)
+Barbershop ⇒ Friseur
+Barn ⇒ Scheune
+Basketball\nCourt ⇒ Basketball-\nplatz
+Body\nShop ⇒ Auto-\nwerkstatt
+Bridge ⇒ Brücke
+Brown Apartment\nBlock ⇒ Brauner\nWohnblock
+Canal ⇒ Kanal
+Car Wash ⇒ Waschanlage
+Chinese \nRestaurant ⇒ Chinesisches\nRestaurant
+Church ⇒ Kirche
+Community\nCenter ⇒ Gemeinde-\nzentrum
+Construction Site ⇒ Baustelle
+Courthouse ⇒ Gericht
+Docks \nWarehouse ⇒ Lagerhaus\nan den Docks
+Docks Warehouse ⇒ Lagerhaus an den Docks
+Fire Station ⇒ Feuerwache
+Gas Station ⇒ Tankstelle
+Hardware Store ⇒ Baumarkt
+Hyland Police Station ⇒ Polizeiwache Hyland
+Laundromat ⇒ Waschsalon
+Liquor \nStore ⇒ Spirituosen-\nladen
+Motel\nOffice ⇒ Motel-\nbüro
+Motel Room 1 ⇒ Motelzimmer 1
+Parking Garage ⇒ Parkhaus
+Pawn Shop ⇒ Pfandhaus
+Pawn shop ⇒ Pfandhaus
+Pharmacy ⇒ Apotheke
+PHARMACY ⇒ APOTHEKE
+Post \nOffice ⇒ Post
+Post Office ⇒ Post
+RV ⇒ Wohnmobil
+Shops ⇒ Läden
+Skatepark ⇒ Skatepark
+Storage Unit ⇒ Lagerraum
+Supermarket ⇒ Supermarkt
+Tattoo Shop ⇒ Tattoostudio
+Town\nHall ⇒ Rathaus
+TOWN   SQUARE ⇒ MARKTPLATZ
+Warehouse ⇒ Lagerhaus
+CAFE & BAKERY ⇒ CAFÉ & BÄCKEREI
+Arms Dealer ⇒ Waffenhändler
+Oscar's Store ⇒ Oscars Laden
+General (legal) supplies ⇒ Allgemeiner (legaler) Bedarf
+General illegal supplies ⇒ Allgemeiner illegaler Bedarf
+Shroom Supplies ⇒ Pilzbedarf
+Weed Seeds ⇒ Grassamen
+Coca Seeds ⇒ Kokasamen
+Coca Leaves ⇒ Kokablätter
+Grain Bag ⇒ Getreidebeutel
+Spore Syringe ⇒ Sporenspritze
+Albert Hoover (Weed Supplier) ⇒ Albert Hoover (Lieferant für Gras)
+Employee of \nthe month ⇒ Mitarbeiter\ndes Monats
+Thanks for the free stuff, \nbozo ⇒ Danke für die Geschenke,\ndu Trottel
+Your donation \nis much appreciated! ⇒ Vielen Dank\nfür deine Spende!
+Hey dumbass, maybe don't leave your stuff lying around! ⇒ Hey du Depp, lass dein Zeug vielleicht nicht einfach rumliegen!
+The <color=#FF5B5B>Bikers</color> are coming to town... ⇒ Die <color=#FF5B5B>Biker</color> kommen in die Stadt...
+
+## Vorspann
+You're a small-time drug dealer from the south. ⇒ Du bist ein kleiner Drogendealer aus dem Süden.
+In a fresh town with no cash, no product, and no contacts. ⇒ In einer fremden Stadt, ohne Geld, ohne Ware und ohne Kontakte.
+You only know one way to make money. Time to get to work. ⇒ Du kennst nur einen Weg, an Geld zu kommen. Zeit, an die Arbeit zu gehen.
+
+## Drogenarten
+Marijuana ⇒ Marihuana
+Methamphetamine ⇒ Methamphetamin
+Cocaine ⇒ Kokain
+Shrooms ⇒ Pilze
+Pseudo ⇒ Pseudo
+Seed ⇒ Samen
+Tools ⇒ Werkzeug
+Furniture ⇒ Möbel
+Lights ⇒ Lampen
+Agriculture ⇒ Anbau
+Extra long life soil ⇒ Besonders langlebige Erde
+Fancy hand woven fabric pot that keeps roots ventilated. Boosts plant growth speed by 15%, but also increases moisture drain by 30% ⇒ Schicker handgewebter Stofftopf, der die Wurzeln gut belüftet. Die Pflanze wächst 15 % schneller, verliert aber auch 30 % schneller Feuchtigkeit.

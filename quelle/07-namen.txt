@@ -1,0 +1,414 @@
+# Tikiz Deutsch für Schedule I: Namen von Gegenständen, Kleidung, Wirkungen, Frisuren und Farben
+# Eigennamen (Sorten, Marken, Fahrzeuge, Läden, Personen) bleiben englisch.
+
+## Restliche Beschreibungen
+Cheap and simple halogen grow light. Must be placed on a suspension rack. ⇒ Billige, einfache Halogen-Pflanzenlampe. Muss an ein Hängegestell.
+Simple LED grow light. Emits a purple light that stimulates plant growth faster than halogen. Must be placed on a suspension rack. ⇒ Einfache LED-Pflanzenlampe. Ihr lila Licht lässt Pflanzen schneller wachsen als Halogen. Muss an ein Hängegestell.
+Very fancy full-spectrum grow light. Stimulates plant growth much faster than halogen. Must be placed on a suspension rack. ⇒ Sehr edle Vollspektrum-Pflanzenlampe. Lässt Pflanzen viel schneller wachsen als Halogen. Muss an ein Hängegestell.
+Syringe containing mushroom spores suspended in sterile liquid. Must be injected into a grain bag to begin growing. ⇒ Spritze mit Pilzsporen in steriler Flüssigkeit. Muss in einen Getreidebeutel gespritzt werden, damit die Zucht beginnt.
+Workstation that contains the interface for laundering money. Must be placed at a business to work. ⇒ Arbeitsplatz für die Geldwäsche. Funktioniert nur in einem Geschäft.
+Handlers will attempt to move items from each \n'source' object to it's corresponding 'destination'. ⇒ Packer bringen Gegenstände von jeder\n"Quelle" zum zugehörigen "Ziel".
+Oscar will sell everything you need to make meth, with the exception of <h1>pseudo</h>. For that, you're gonna need to hook yourself up with a supplier. ⇒ Oscar verkauft dir alles, was du für Meth brauchst, außer <h1>Pseudo</h>. Dafür musst du dir einen Lieferanten suchen.
+Thank you - I'll get to work tonight. It should be done by tomorrow morning. ⇒ Danke. Ich lege heute Nacht los. Bis morgen früh sollte es fertig sein.
+This is not a meeting you want to miss. You've got 24 hours to get here. ⇒ Dieses Treffen willst du nicht verpassen. Du hast 24 Stunden, um herzukommen.
+
+## Anbau und Herstellung
+AC Unit ⇒ Klimagerät
+AC unit ⇒ Klimagerät
+Acid ⇒ Säure
+Additive ⇒ Zusatz
+Air Pot ⇒ Luft-Topf
+Baggie ⇒ Tütchen
+Jar ⇒ Glas
+Brick ⇒ Block
+Brick press ⇒ Blockpresse
+Big Sprinkler ⇒ Großer Sprinkler
+Pot Sprinkler ⇒ Topf-Sprinkler
+Sprinkler ⇒ Sprinkler
+Soil Pourer ⇒ Erdspender
+Soil pourer ⇒ Erdspender
+Coca Leaf ⇒ Kokablatt
+Coca leaf ⇒ Kokablatt
+Coca Seed ⇒ Kokasamen
+Cocaine Base ⇒ Kokainbase
+Drying rack ⇒ Trockengestell
+Extra Long-Life Soil ⇒ Besonders langlebige Erde
+Long-Life Soil ⇒ Langlebige Erde
+Soil ⇒ Erde
+Fertilizer ⇒ Dünger
+Speed Grow ⇒ Speed Grow
+Full Spectrum Grow Light ⇒ Vollspektrum-Pflanzenlampe
+Halogen Grow Light ⇒ Halogen-Pflanzenlampe
+LED Grow Light ⇒ LED-Pflanzenlampe
+Suspension Rack ⇒ Hängegestell
+Grain bag ⇒ Getreidebeutel
+Green Crack Seed ⇒ Green-Crack-Samen
+OG Kush Seed ⇒ OG-Kush-Samen
+Sour Diesel Seed ⇒ Sour-Diesel-Samen
+Granddaddy Purple Seed ⇒ Granddaddy-Purple-Samen
+Weed seed ⇒ Grassamen
+Weed ⇒ Gras
+Grow Tent ⇒ Growzelt
+High-Quality Pseudo ⇒ Hochwertiges Pseudo
+Low-Quality Pseudo ⇒ Minderwertiges Pseudo
+Iodine ⇒ Jod
+Phosphorus ⇒ Phosphor
+Laundering Station ⇒ Waschstation
+Liquid Baby Blue ⇒ Flüssiges Baby Blue
+Liquid Biker Crank ⇒ Flüssiges Biker Crank
+Liquid Glass ⇒ Flüssiges Glass
+Liquid Meth ⇒ Flüssiges Meth
+Management Clipboard ⇒ Klemmbrett
+Clipboard ⇒ Klemmbrett
+Mixing Station Mk2 ⇒ Mischstation Mk2
+Mixing station ⇒ Mischstation
+Moisture Preserving Pot ⇒ Feuchthalte-Topf
+Moisture-Preserving Pot ⇒ Feuchthalte-Topf
+Plastic Pot ⇒ Plastiktopf
+Mushroom Substrate ⇒ Pilzsubstrat
+Mushroom bed ⇒ Pilzbeet
+Substrate Bag ⇒ Substratsack
+Substrate bag ⇒ Substratsack
+Shroom ⇒ Pilz
+Shroom Spawn ⇒ Pilzbrut
+Syringe ⇒ Spritze
+Spray Bottle ⇒ Sprühflasche
+Spray Paint ⇒ Sprühfarbe
+Graffiti Cleaner ⇒ Graffiti-Entferner
+Trimmers ⇒ Gartenschere
+Watering Can ⇒ Gießkanne
+Trash ⇒ Müll
+Trash Bag ⇒ Müllsack
+Trash Can ⇒ Mülleimer
+Small Trash Can ⇒ Kleiner Mülleimer
+Trash Grabber ⇒ Müllgreifer
+Dumpster ⇒ Müllcontainer
+Briefcase ⇒ Koffer
+Sample ⇒ Probe
+Bomb ⇒ Bombe
+Sewer Key ⇒ Kanalschlüssel
+
+## Möbel und Lager
+Antique Wall Lamp ⇒ Antike Wandlampe
+Modern Wall Lamp ⇒ Moderne Wandlampe
+Modern wall lamp ⇒ Moderne Wandlampe
+Floor Lamp ⇒ Stehlampe
+Floor lamp ⇒ Stehlampe
+Bed ⇒ Bett
+Coffee Table ⇒ Couchtisch
+Conference Table ⇒ Konferenztisch
+Metal Square Table ⇒ Quadratischer Metalltisch
+Plastic Table ⇒ Plastiktisch
+Display Cabinet ⇒ Vitrine
+Display cabinet ⇒ Vitrine
+Filing Cabinet ⇒ Aktenschrank
+Grandfather Clock ⇒ Standuhr
+Grandfather clock ⇒ Standuhr
+Wall Clock ⇒ Wanduhr
+Wall clock ⇒ Wanduhr
+Golden Toilet ⇒ Goldene Toilette
+Toilet ⇒ Toilette
+Jukebox ⇒ Jukebox
+Persian Rug ⇒ Perserteppich
+Safe ⇒ Tresor
+Small Safe ⇒ Kleiner Tresor
+Small Storage Closet ⇒ Kleiner Lagerschrank
+Medium Storage Closet ⇒ Mittlerer Lagerschrank
+Large Storage Closet ⇒ Großer Lagerschrank
+Huge Storage Closet ⇒ Riesiger Lagerschrank
+Small Storage Rack ⇒ Kleines Lagerregal
+Medium Storage Rack ⇒ Mittleres Lagerregal
+Large Storage Rack ⇒ Großes Lagerregal
+Wall-Mounted Shelf ⇒ Wandregal
+Metal Sign ⇒ Metallschild
+Wooden Sign ⇒ Holzschild
+Artwork (Beach Day) ⇒ Bild (Beach Day)
+Artwork (Lines) ⇒ Bild (Lines)
+Artwork (Menace) ⇒ Bild (Menace)
+Artwork (Millie) ⇒ Bild (Millie)
+Artwork (Offer) ⇒ Bild (Offer)
+Artwork (Rapscallion) ⇒ Bild (Rapscallion)
+Garbage Throne ⇒ Müllthron
+Garbage throne ⇒ Müllthron
+Trash Crown ⇒ Müllkrone
+Whiteboard ⇒ Tafel
+
+## Essen, Medizin, Mischzutaten
+Addy ⇒ Addy
+Banana ⇒ Banane
+Battery ⇒ Batterie
+Chili ⇒ Chili
+Cuke ⇒ Cuke
+Donut ⇒ Donut
+Energy Drink ⇒ Energydrink
+Flu Medicine ⇒ Grippemittel
+Gasoline ⇒ Benzin
+Horse Semen ⇒ Pferdesperma
+Mega Bean ⇒ Megabohne
+Motor Oil ⇒ Motoröl
+Mouth Wash ⇒ Mundwasser
+Mouth wash ⇒ Mundwasser
+Paracetamol ⇒ Paracetamol
+Viagor ⇒ Viagor
+Gold Bar ⇒ Goldbarren
+Gold bar ⇒ Goldbarren
+Gold Chain ⇒ Goldkette
+Silver Chain ⇒ Silberkette
+Gold Watch ⇒ Golduhr
+Silver Watch ⇒ Silberuhr
+Friendly Note #1 ⇒ Freundlicher Zettel Nr. 1
+Friendly Note #2 ⇒ Freundlicher Zettel Nr. 2
+Friendly Note #3 ⇒ Freundlicher Zettel Nr. 3
+Sticky Note ⇒ Klebezettel
+
+## Waffen
+Baseball Bat ⇒ Baseballschläger
+Frying Pan ⇒ Bratpfanne
+Frying pan ⇒ Bratpfanne
+Machete ⇒ Machete
+Revolver ⇒ Revolver
+Revolver Cylinder ⇒ Revolvertrommel
+Golden M1911 ⇒ Goldene M1911
+M1911 (Gold) ⇒ M1911 (Gold)
+Pump Shotgun ⇒ Pumpgun
+Shotgun Shell ⇒ Schrotpatrone
+Baton ⇒ Schlagstock
+Lethal ⇒ Tödlich
+
+## Skateboards und Fahrzeuge
+Skateboard ⇒ Skateboard
+Cheap Skateboard ⇒ Billiges Skateboard
+Cheap skateboard ⇒ Billiges Skateboard
+Cruiser ⇒ Cruiser
+Golden Skateboard ⇒ Goldenes Skateboard
+Lightweight Skateboard ⇒ Leichtes Skateboard
+Lightweight skateboard ⇒ Leichtes Skateboard
+Offroad Skateboard ⇒ Gelände-Skateboard
+Offroad skateboard ⇒ Gelände-Skateboard
+
+## Kleidung
+Apron ⇒ Schürze
+Aqua Tie-Dye Shirt ⇒ Batikshirt Türkis
+Purple Tie-Dye Shirt ⇒ Batikshirt Lila
+Yellow Tie-Dye Shirt ⇒ Batikshirt Gelb
+T-Shirt Tie-Dye Aqua ⇒ Batik-T-Shirt Türkis
+T-Shirt Tie-Dye Green ⇒ Batik-T-Shirt Grün
+T-Shirt Tie-Dye Pink ⇒ Batik-T-Shirt Pink
+T-Shirt Tie-Dye Yellow ⇒ Batik-T-Shirt Gelb
+Bandana ⇒ Bandana
+Flag Bandana ⇒ Flaggen-Bandana
+Paisley Bandana ⇒ Paisley-Bandana
+USA Bandana ⇒ USA-Bandana
+Bateman Glasses ⇒ Bateman-Brille
+Browline Glasses ⇒ Browline-Brille
+Commie Glasses ⇒ Kommunistenbrille
+Rectangle Frame Glasses ⇒ Eckige Brille
+Rectangular Frame Glasses ⇒ Eckige Brille
+Round Tinted Glasses ⇒ Runde getönte Brille
+Small Round Glasses ⇒ Kleine runde Brille
+Gold Aviators ⇒ Goldene Pilotenbrille
+Silver Aviators ⇒ Silberne Pilotenbrille
+Heart Shades ⇒ Herzbrille
+Shutter Shades ⇒ Lamellenbrille
+Speed Dealer Shades ⇒ Schnelle Brille
+Star Shades ⇒ Sternbrille
+Legend Sunglasses ⇒ Legenden-Sonnenbrille
+The Legend Sunglasses ⇒ Die Legenden-Sonnenbrille
+Beanie ⇒ Mütze
+Beer Hat ⇒ Bierhut
+Bucket Hat ⇒ Fischerhut
+Cap ⇒ Kappe
+Chef Hat ⇒ Kochmütze
+Cowboy Hat ⇒ Cowboyhut
+Flat Cap ⇒ Schiebermütze
+Jet Helmet ⇒ Jethelm
+Mushroom Hat ⇒ Pilzhut
+Panzer Helmet ⇒ Panzerhelm
+Police Cap ⇒ Polizeimütze
+Porkpie Hat ⇒ Porkpie-Hut
+Santa Hat ⇒ Weihnachtsmütze
+Taco Ticklers Cap ⇒ Taco-Ticklers-Kappe
+Belt ⇒ Gürtel
+Police Belt ⇒ Polizeigürtel
+Biker Jacket ⇒ Bikerjacke
+Blazer ⇒ Blazer
+Collar Jacket ⇒ Kragenjacke
+Leather Jacket ⇒ Lederjacke
+Hazmat Suit ⇒ Schutzanzug
+Priest Gown ⇒ Priestergewand
+Open Vest ⇒ Offene Weste
+Vest ⇒ Weste
+Tactical Vest ⇒ Taktische Weste
+Police Tactical Vest ⇒ Taktische Polizeiweste
+Blue Tie ⇒ Blaue Krawatte
+Brown Tie ⇒ Braune Krawatte
+Green Tie ⇒ Grüne Krawatte
+Red Tie ⇒ Rote Krawatte
+Checked Tie ⇒ Karierte Krawatte
+Cross Tie ⇒ Kreuzkrawatte
+Dotted Tie ⇒ Gepunktete Krawatte
+Striped Tie ⇒ Gestreifte Krawatte
+Button-Up Shirt ⇒ Hemd
+Button-up Shirt ⇒ Hemd
+Button-Up Shirt (Rolled) ⇒ Hemd (gekrempelt)
+Button-up Shirt (Rolled) ⇒ Hemd (gekrempelt)
+Flannel Button-up Shirt ⇒ Flanellhemd
+Flannel Shirt ⇒ Flanellhemd
+Dirty Tank Top ⇒ Dreckiges Unterhemd
+Stained Singlet ⇒ Fleckiges Unterhemd
+Hot Shirt ⇒ Heißes Shirt
+Meshtop ⇒ Netzshirt
+Molerats Jersey ⇒ Molerats-Trikot
+Jersey ⇒ Trikot
+Shirt ⇒ Shirt
+T-Shirt ⇒ T-Shirt
+Tucked T-Shirt ⇒ T-Shirt (in der Hose)
+Tube Top ⇒ Bandeau-Top
+V-Neck ⇒ V-Ausschnitt
+V-Neck Shirt ⇒ V-Shirt
+Cargo Pants ⇒ Cargohose
+Jeans ⇒ Jeans
+Jorts ⇒ Jeansshorts
+Overalls ⇒ Latzhose
+Pants ⇒ Hose
+Long Skirt ⇒ Langer Rock
+Skirt ⇒ Rock
+Female Underwear ⇒ Damenunterwäsche
+Male Underwear ⇒ Herrenunterwäsche
+Combat Boots ⇒ Kampfstiefel
+Dress Shoes ⇒ Lederschuhe
+Flats ⇒ Ballerinas
+Sandals ⇒ Sandalen
+Sneakers ⇒ Sneaker
+Fingerless Gloves ⇒ Fingerlose Handschuhe
+Gloves ⇒ Handschuhe
+Respirator ⇒ Atemmaske
+Mask ⇒ Maske
+Earpiece ⇒ Ohrstöpsel
+
+## Aussehen
+Afro ⇒ Afro
+Bowl Cut ⇒ Topfschnitt
+Buzz Cut ⇒ Kurzhaarschnitt
+Buzz cut ⇒ Kurzhaarschnitt
+Close Buzz Cut ⇒ Stoppelschnitt
+Close Buzz cut ⇒ Stoppelschnitt
+Double Top Knot ⇒ Doppelter Dutt
+Double top knot ⇒ Doppelter Dutt
+Fringe Ponytail ⇒ Pferdeschwanz mit Pony
+High Bun ⇒ Hoher Dutt
+Low Bun ⇒ Tiefer Dutt
+Long Curly Hair ⇒ Lange Locken
+Long Slicked Back ⇒ Lang, zurückgekämmt
+Messy Bob ⇒ Zerzauster Bob
+Mid Fringe ⇒ Mittellanger Pony
+Mohawk ⇒ Irokese
+Monk ⇒ Mönch
+Peaked ⇒ Spitz
+Receding ⇒ Geheimratsecken
+Shoulder Length Hair ⇒ Schulterlang
+Spiky ⇒ Stachelig
+Beard Bushy ⇒ Buschiger Bart
+Beard Bushy Moustache ⇒ Buschiger Bart mit Schnauzer
+Beard Full ⇒ Vollbart
+Beard Handlebar ⇒ Lenkerbart
+Beard Mutton Chops ⇒ Backenbart
+Beard Soul Patch ⇒ Unterlippenbart
+Chevron Mustache ⇒ Schnauzer
+Goatee ⇒ Ziegenbart
+Stubble ⇒ Stoppeln
+Chest Hair ⇒ Brusthaar
+Eye Shadow ⇒ Lidschatten
+Face Tattoos 1 ⇒ Gesichtstattoos 1
+Forehead Cross ⇒ Kreuz auf der Stirn
+Freckles ⇒ Sommersprossen
+Old person wrinkles ⇒ Altersfalten
+Teardrop ⇒ Träne
+Tired eyes ⇒ Müde Augen
+Tribal ⇒ Tribal
+
+## Wirkungen
+Anti-gravity ⇒ Schwerelos
+Athletic ⇒ Sportlich
+Balding ⇒ Schütteres Haar
+Bright-Eyed ⇒ Leuchtaugen
+Calming ⇒ Beruhigend
+Calorie-Dense ⇒ Kalorienbombe
+Cyclopean ⇒ Zyklop
+Disorienting ⇒ Verwirrend
+Electrifying ⇒ Elektrisierend
+Energizing ⇒ Belebend
+Euphoric ⇒ Euphorisch
+Explosive ⇒ Explosiv
+Focused ⇒ Konzentriert
+Foggy ⇒ Nebelig
+Gingeritis ⇒ Rotschopf
+Glowie ⇒ Leuchtend
+Jennerising ⇒ Geschlechtertausch
+Laxative ⇒ Abführend
+Long faced ⇒ Langgesicht
+Munchies ⇒ Fressflash
+Paranoia ⇒ Paranoia
+Refreshing ⇒ Erfrischend
+Schizophrenic ⇒ Schizophren
+Sedating ⇒ Einschläfernd
+Seizure ⇒ Krampfanfall
+Shrinking ⇒ Schrumpfend
+Slippery ⇒ Rutschig
+Smelly ⇒ Stinkend
+Sneaky ⇒ Leisetreter
+Spicy ⇒ Scharf
+Thought-Provoking ⇒ Großer Kopf
+Toxic ⇒ Giftig
+Tropic Thunder ⇒ Tropic Thunder
+Zombifying ⇒ Zombie
+Giraffying ⇒ Giraffenhals
+
+## Farben
+Black ⇒ Schwarz
+Blue ⇒ Blau
+Brown ⇒ Braun
+Dark Blue ⇒ Dunkelblau
+Dark Green ⇒ Dunkelgrün
+Dark Grey ⇒ Dunkelgrau
+Green ⇒ Grün
+Light Blue ⇒ Hellblau
+Light Green ⇒ Hellgrün
+Light Grey ⇒ Hellgrau
+Orange ⇒ Orange
+Pink ⇒ Pink
+Purple ⇒ Lila
+Red ⇒ Rot
+White ⇒ Weiß
+Yellow ⇒ Gelb
+
+## Sonstiges
+Arms dealer ⇒ Waffenhändler
+Bikers ⇒ Biker
+Businessmen ⇒ Geschäftsleute
+Hippies ⇒ Hippies
+Chemist ⇒ Chemiker
+Cleaner ⇒ Putzkraft
+Packager ⇒ Packer
+Law Abiding Citizen ⇒ Gesetzestreuer Bürger
+Clothing Store ⇒ Kleiderladen
+Clothing store ⇒ Kleiderladen
+Dealership ⇒ Autohaus
+Bodyshop ⇒ Autowerkstatt
+Liquor Store ⇒ Spirituosenladen
+Motel Room ⇒ Motelzimmer
+Police Station ⇒ Polizeiwache
+Police station ⇒ Polizeiwache
+Fire station ⇒ Feuerwache
+Town hall ⇒ Rathaus
+Sewer ⇒ Kanalisation
+Sewer Office ⇒ Kanalbüro
+Sewer office ⇒ Kanalbüro
+Sewer Goblin ⇒ Kanalkobold
+Vending Machine ⇒ Verkaufsautomat
+Foot patrol ⇒ Fußstreife
+Overcast ⇒ Bedeckt
+Yes ⇒ Ja
+Skip ⇒ Überspringen
+Tutorial ⇒ Einführung
+Nvm ⇒ Egal

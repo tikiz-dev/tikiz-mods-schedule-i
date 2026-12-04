@@ -1,0 +1,135 @@
+# Tikiz Deutsch für Schedule I: Texte, die das Spiel aus Bausteinen zusammensetzt (Produkt, Preis, Name, Ort, Uhrzeit).
+# sr: = Muster, dessen eingefangene Teile ($1, $2 ...) einzeln weiterübersetzt werden. Im Spiel zu prüfen.
+
+## Anfragen von Kunden
+sr:"^Ay bro you got (.+?)\? I'll pay (.+?) for it$" ⇒ Ey Bro, hast du $1? Ich zahl $2 dafür
+sr:"^Ayo dawg, if you got (.+?) I'll pay (.+?) for it\. Deal\?$" ⇒ Ey Digga, hast du $1? Zahl $2 dafür. Deal?
+sr:"^Hello, I liked that sample you gave me\. Can I get (.+?)\? I can pay (.+?)$" ⇒ Hallo, deine Probe war gut. Krieg ich $1? Ich kann $2 zahlen
+sr:"^Hello, I'm after (.+?)\. I can pay (.+?) for it\.$" ⇒ Hallo, ich suche $1. Zahle $2 dafür.
+sr:"^Hey dog, I need (.+?)\. I'll pay (.+?)\. Deal\?$" ⇒ Hey Digga, brauch $1. Zahl $2. Deal?
+sr:"^Hey, I need (.+?)\. I'll pay (.+?)\. Deal\?$" ⇒ Hey, brauch $1. Zahl $2. Deal?
+sr:"^Hey, can I get (.+?)\? I'll pay (.+?)$" ⇒ Hey, krieg ich $1? Zahl $2
+sr:"^Hey, have you got (.+?)\? I'll pay (.+?) for it$" ⇒ Hey, hast du $1? Ich zahl $2 dafür
+sr:"^Hey, if you got (.+?) I'll pay (.+?) for it\. Deal\?$" ⇒ Hey, hast du $1? Zahl $2 dafür. Deal?
+sr:"^Hey, my friend recommended you\. Can I get (.+?)\? I'll pay (.+?)\.$" ⇒ Hey, ein Freund empfiehlt dich. Krieg ich $1? Zahl $2.
+sr:"^Hey, my friend said you were selling some good stuff\. Could I get (.+?)\? I'll pay (.+?) for it\.$" ⇒ Hey, ein Freund meinte, du hast gutes Zeug. Krieg ich $1? Ich zahl $2 dafür.
+sr:"^Hey, that sample was some good stuff\. Could I get (.+?)\? I'll pay (.+?) for it\.$" ⇒ Hey, die Probe war richtig gut. Krieg ich $1? Ich zahl $2 dafür.
+sr:"^Hey, you gave me a sample earlier\. Very nice stuff\. Can I get (.+?)\? I'll pay (.+?)\.$" ⇒ Hey, deine Probe vorhin war echt gut. Krieg ich $1? Ich zahl $2.
+sr:"^Hi\. My friend said you were selling\. Could I get (.+?)\? I can pay (.+?)$" ⇒ Hi. Ein Freund sagt, du verkaufst. Krieg ich $1? Ich zahl $2
+sr:"^I NEED (.+?)\. I GOT (.+?)\. DEAL\?$" ⇒ BRAUCH $1. HAB $2. DEAL?
+sr:"^I'm after (.+?)\. I can pay (.+?) for it Deal\?\?$" ⇒ Ich suche $1. Zahle $2 dafür. Deal??
+sr:"^Need me (.+?)! I'll pay (.+?) yeah\?\?$" ⇒ Brauch $1! Zahl $2, ja??
+sr:"^U got (.+?)\?\?\? I'll pay (.+?) for it\. DEAL\?$" ⇒ Hast du $1??? Zahl $2 dafür. DEAL?
+sr:"^Whats up bro, I'm after (.+?)\. I can pay (.+?) for it\.$" ⇒ Was geht, Bro, ich suche $1. Zahle $2 dafür.
+sr:"^Yo homie, can I get (.+?)\? I'll pay (.+?)$" ⇒ Yo Digga, krieg ich $1? Zahl $2
+sr:"^You got (.+?)\? I'll pay (.+?) for it$" ⇒ Hast du $1? Ich zahl $2 dafür
+sr:"^We need (.+?)\. You've got (.+?) days to get it to us\. Payment is (.+?)\.$" ⇒ Wir brauchen $1. Du hast $2 Tage Zeit. Bezahlung: $3.
+
+## Verhandeln
+sr:"^Best I can do is (.+)$" ⇒ Höchstens $1
+sr:"^How 'bout (.+)\?$" ⇒ Und $1?
+sr:"^How does (.+) sound\?$" ⇒ Wie klingt $1?
+sr:"^How's (.+)\?$" ⇒ Und $1?
+sr:"^I can do (.+)\. We got a deal\?$" ⇒ Ich mach $1. Deal?
+sr:"^I can give you (.+)$" ⇒ Ich geb dir $1
+sr:"^Let's call it (.+)\. Deal\?$" ⇒ Sagen wir $1. Deal?
+sr:"^Deal \((.+)\)$" ⇒ Deal ($1)
+sr:"^Deal (<color.+)$" ⇒ Deal $1
+sr:"^Yes \((.+)\)$" ⇒ Ja ($1)
+
+## Treffpunkt und Zeit
+sr:"^Agreed\. I'll be (.+) for the next 6 hours\.$" ⇒ Einverstanden. Ich bin 6 Std. $1.
+sr:"^Got it\. I'll be (.+) for the next 6 hours\.$" ⇒ Verstanden. Ich bin 6 Std. $1.
+sr:"^Okay\. I'll be (.+) for the next 6 hours\.$" ⇒ Okay. Ich bin 6 Std. $1.
+sr:"^Alright cool, I'll meet you (.+) between (.+) and (.+)\.$" ⇒ Alles klar, cool. Treffen uns $1, $2 bis $3.
+sr:"^Cheers bro, I'll meet you (.+) between (.+) and (.+)\.$" ⇒ Danke, Bro. Treffen uns $1, $2 bis $3.
+sr:"^Good!! I'll see u (.+) between (.+) and (.+)\.$" ⇒ Gut!! Sehen uns $1, $2 bis $3.
+sr:"^Great, I'll meet you (.+) between (.+) and (.+)\.$" ⇒ Super. Treffen uns $1, $2 bis $3.
+sr:"^Hell yeah my friend, I'll meet you (.+) between (.+) and (.+)\.$" ⇒ Aber hallo, mein Freund. Treffen uns $1, $2 bis $3.
+sr:"^Ok, I'll meet you (.+) between (.+) and (.+)\.$" ⇒ Okay. Treffen uns $1, $2 bis $3.
+sr:"^Sick as, I'll meet you (.+) between (.+) and (.+)\.$" ⇒ Fett. Treffen uns $1, $2 bis $3.
+sr:"^Sweet as homie, I'll meet you (.+) between (.+) and (.+)\.$" ⇒ Geil, Digga. Treffen uns $1, $2 bis $3.
+sr:"^Hey, that drop is ready (.+)$" ⇒ Hey, Lieferung liegt $1
+sr:"^The drop is ready\. You can find it (.+)$" ⇒ Lieferung ist bereit. Sie liegt $1
+sr:"^Your drop is ready\. Grab it (.+)$" ⇒ Lieferung bereit. Hol sie $1
+sr:"^Copy\. I'll message you when it's ready in about (.+)\.$" ⇒ Verstanden. Ich melde mich, in etwa $1.
+sr:"^Got it\. I'll let you know when it's ready\. Should be about (.+)$" ⇒ Alles klar. Ich sag Bescheid, wenn es so weit ist. Etwa $1
+sr:"^Working on it\. Should be ready in around (.+)$" ⇒ Bin dran. Sollte in etwa $1 fertig sein
+
+## Empfehlungen
+sr:"^Cheers dog\. My friend (.+) might like your stuff\. Go check them out$" ⇒ Danke, Digga. $1 könnte dein Zeug mögen. Schau mal vorbei
+sr:"^Cheers\. My friend (.+) might like your stuff\. Go check them out$" ⇒ Danke. $1 könnte dein Zeug mögen. Schau mal vorbei
+sr:"^Oooh very nice! My friend (.+) might like your stuff\. Go check them out$" ⇒ Oooh, sehr schön! $1 könnte dein Zeug mögen. Schau mal vorbei
+sr:"^Cheers\. My friend (.+) is a dealer and might be able to help you move your stuff\. You should go speak to them\.$" ⇒ Danke. $1 dealt und könnte dir beim Verkaufen helfen. Meld dich da mal.
+sr:"^Thanks\. Hey, my friend (.+) is a dealer and can help you move your product\. You should go speak to them\.$" ⇒ Danke. Hey, $1 dealt und kann dir beim Verkaufen helfen. Meld dich da mal.
+sr:"^Thank you\. You should go talk to (.+) - they might be able to help you move your stuff\.$" ⇒ Danke. Sprich mal mit $1, da könntest du Hilfe beim Verkaufen bekommen.
+sr:"^Finally some good stuff! Maybe go talk to (.+)\. I think they'd like your product$" ⇒ Endlich gutes Zeug! Sprich mal mit $1. Deine Ware käme da gut an
+sr:"^Much appreciated mulatto\. Maybe go talk to (.+)\. I think they'd like your product$" ⇒ Vielen Dank, mein Lieber. Sprich mal mit $1. Deine Ware käme da gut an
+sr:"^Much appreciated\. Maybe go talk to (.+)\. I think they'd like your product$" ⇒ Vielen Dank. Sprich mal mit $1. Deine Ware käme da gut an
+sr:"^Thank you my dude\. You should go talk to (.+) - I think they'll like your stuff$" ⇒ Danke, Alter. Sprich mal mit $1, dein Zeug kommt da sicher gut an
+sr:"^Thank you\. You should go talk to (.+) - I think they'll like your stuff$" ⇒ Danke. Sprich mal mit $1, dein Zeug kommt da sicher gut an
+sr:"^You got some good stuff! You should go talk to (.+) - I think they'll like your stuff$" ⇒ Du hast gutes Zeug! Sprich mal mit $1, das kommt da sicher gut an
+sr:"^Thanks bro\. Hey my friend (.+) might be interested in your stuff\. You should go talk to them\.$" ⇒ Danke, Bro. Hey, $1 hätte vielleicht Interesse an deinem Zeug. Meld dich da mal.
+sr:"^Thanks\. Hey my friend (.+) might be interested in your stuff\. You should go talk to them\.$" ⇒ Danke. Hey, $1 hätte vielleicht Interesse an deinem Zeug. Meld dich da mal.
+sr:"^Yes thank you!!\. Hey my friend (.+) might be interested in your stuff\. You should go talk to them\.$" ⇒ Ja, danke!! Hey, $1 hätte vielleicht Interesse an deinem Zeug. Meld dich da mal.
+sr:"^This is good shit\. (.+) might be interested\. You should go talk to them\.$" ⇒ Das ist gutes Zeug. $1 hätte vielleicht Interesse. Meld dich da mal.
+sr:"^Very nice bro\. (.+) might be interested\. You should go talk to them\.$" ⇒ Sehr schön, Bro. $1 hätte vielleicht Interesse. Meld dich da mal.
+sr:"^Very nice\. (.+) might be interested\. You should go talk to them\.$" ⇒ Sehr schön. $1 hätte vielleicht Interesse. Meld dich da mal.
+
+## Dealer, Mitarbeiter, Lieferanten
+sr:"^Alright, I'll be a dealer for you but there is a (.+) signing fee, and I'll take a (.+) cut of each sale\. We got a deal\?$" ⇒ Na gut, ich deale für dich. Aber ich will $1 Handgeld und $2 von jedem Verkauf. Abgemacht?
+sr:"^That'll be a (.+) signing fee, and the employee's daily wage will be (.+)\.$" ⇒ Das macht $1 Vermittlungsgebühr, und der Tageslohn des Mitarbeiters beträgt $2.
+sr:"^(.+) will draw their daily wage from this briefcase\.$" ⇒ $1 nimmt sich den Tageslohn aus diesem Koffer.
+sr:"^So you'd like to reassign me to (.+)\? I'll go there as soon as I finish my current task\.$" ⇒ Du willst mich also hierhin versetzen: $1? Ich gehe hin, sobald ich meine Aufgabe erledigt habe.
+sr:"^I'm still currently waiting on a payment of (.+)\. Please deposit it into my stash box when you've got a chance\.$" ⇒ Ich warte immer noch auf eine Zahlung von $1. Leg sie bitte bei Gelegenheit in mein Versteck.
+sr:"^Just reminding you that you owe me (.+)\. Please deposit the amount into my stash box when you're ready\.$" ⇒ Nur zur Erinnerung: Du schuldest mir $1. Leg den Betrag bitte in mein Versteck, wenn du so weit bist.
+sr:"^When you're ready please deposit (.+) into my stash box - your debt is still unpaid\.$" ⇒ Wenn du so weit bist, leg bitte $1 in mein Versteck. Deine Schulden sind noch offen.
+
+## Kaufen und Mieten
+sr:"^Great\. It'll be (.+) for the week, ok\?$" ⇒ Schön. Das macht $1 für die Woche, okay?
+sr:"^Oh yes very good! (.+) for room, yes\?$" ⇒ Oh ja, sehr gut! $1 für Zimmer, ja?
+sr:"^That'll be (.+) for the (.+)\. Sound good\?$" ⇒ Das macht $1 für: $2. Einverstanden?
+sr:"^So you'd like to purchase the (.+)\?$" ⇒ Du möchtest also das hier kaufen: $1?
+sr:"^So you'd like to purchase (.+)\? Payments are made from your online balance\.$" ⇒ Du möchtest also das hier kaufen: $1? Bezahlt wird von deinem Konto.
+sr:"^I wanna help you, but I'll be out of a job if the mayor finds out\. I'll need (.+) for it to be worth the risk\.$" ⇒ Ich will dir ja helfen, aber wenn der Bürgermeister das mitkriegt, bin ich meinen Job los. Für $1 wäre es mir das Risiko wert.
+sr:"^Let's say (.+) in cash, and I can get it done for you overnight\.$" ⇒ Sagen wir $1 in bar, dann erledige ich das über Nacht für dich.
+sr:"^Hmm\.\.\. Oscar seen one lying around somewhere in (.+) I think\.\.\.$" ⇒ Hmm... Oscar hat einen irgendwo herumliegen sehen, in $1, glaube ich...
+sr:"^Oh! And I remember hearing (.+) has one! Sorry, Oscar isn't very good with names\. Hope this helps\.$" ⇒ Oh! Und Oscar hat gehört, dass $1 einen hat! Tut mir leid, Oscar kann sich Namen schlecht merken. Hoffentlich hilft das.
+sr:"^Hyland Manor \((.+)\)$" ⇒ Hyland Manor ($1)
+sr:"^Hyland Medical \((.+)\)$" ⇒ Hyland Medical ($1)
+sr:"^Taco Ticklers \((.+)\)$" ⇒ Taco Ticklers ($1)
+sr:"^The Barn \((.+)\)$" ⇒ Die Scheune ($1)
+sr:"^The Bungalow \((.+)\)$" ⇒ Der Bungalow ($1)
+sr:"^The Car Wash \((.+)\)$" ⇒ Die Waschanlage ($1)
+sr:"^The Docks Warehouse \((.+)\)$" ⇒ Das Lagerhaus an den Docks ($1)
+sr:"^The Laundromat \((.+)\)$" ⇒ Der Waschsalon ($1)
+sr:"^The Post Office \((.+)\)$" ⇒ Die Post ($1)
+sr:"^The storage unit at Stash & Dash \((.+)\)$" ⇒ Der Lagerraum bei Stash & Dash ($1)
+sr:"^The (Bruiser|Cheetah|Dinkler|Hotbox|Hounddog|Shitbox|Veeper) \((.+)\)$" ⇒ $1 ($2)
+Backups are stored in this folder:\n%USERPROFILE%\\AppData\\LocalLow\\TVGS\\Schedule I\\Saves\\<STEAM_ID>\\Backups ⇒ Sicherungen liegen in diesem Ordner:\n%USERPROFILE%\\AppData\\LocalLow\\TVGS\\Schedule I\\Saves\\<STEAM_ID>\\Backups
+
+## Uhrzeiten (12-Stunden-Anzeige des Spiels in 24 Stunden)
+r:"^12:(\d{2}) AM$" ⇒ 0:$1 Uhr
+r:"^1:(\d{2}) AM$" ⇒ 1:$1 Uhr
+r:"^2:(\d{2}) AM$" ⇒ 2:$1 Uhr
+r:"^3:(\d{2}) AM$" ⇒ 3:$1 Uhr
+r:"^4:(\d{2}) AM$" ⇒ 4:$1 Uhr
+r:"^5:(\d{2}) AM$" ⇒ 5:$1 Uhr
+r:"^6:(\d{2}) AM$" ⇒ 6:$1 Uhr
+r:"^7:(\d{2}) AM$" ⇒ 7:$1 Uhr
+r:"^8:(\d{2}) AM$" ⇒ 8:$1 Uhr
+r:"^9:(\d{2}) AM$" ⇒ 9:$1 Uhr
+r:"^10:(\d{2}) AM$" ⇒ 10:$1 Uhr
+r:"^11:(\d{2}) AM$" ⇒ 11:$1 Uhr
+r:"^12:(\d{2}) PM$" ⇒ 12:$1 Uhr
+r:"^1:(\d{2}) PM$" ⇒ 13:$1 Uhr
+r:"^2:(\d{2}) PM$" ⇒ 14:$1 Uhr
+r:"^3:(\d{2}) PM$" ⇒ 15:$1 Uhr
+r:"^4:(\d{2}) PM$" ⇒ 16:$1 Uhr
+r:"^5:(\d{2}) PM$" ⇒ 17:$1 Uhr
+r:"^6:(\d{2}) PM$" ⇒ 18:$1 Uhr
+r:"^7:(\d{2}) PM$" ⇒ 19:$1 Uhr
+r:"^8:(\d{2}) PM$" ⇒ 20:$1 Uhr
+r:"^9:(\d{2}) PM$" ⇒ 21:$1 Uhr
+r:"^10:(\d{2}) PM$" ⇒ 22:$1 Uhr
+r:"^11:(\d{2}) PM$" ⇒ 23:$1 Uhr

@@ -1,0 +1,35 @@
+Tikiz Deutsch für Schedule I
+============================
+
+Eigene deutsche Übersetzung für Schedule I (Spielversion 0.4.7f12). Rund 3.300 Einträge: Menüs, Einstellungen,
+Aufgaben, Handy-Apps, Nachrichten und Deals, Dialoge, Gegenstände, Wirkungen, Läden, Casino, Polizei.
+Du-Form, lockerer Ton. Namen von Personen, Läden, Regionen, Sorten und Fahrzeugen bleiben wie im Original.
+
+Einbau
+------
+1. MelonLoader 0.7.3 installieren (https://github.com/LavaGang/MelonLoader/releases) und das Spiel einmal starten.
+2. Den Inhalt dieser ZIP in den Spielordner entpacken (dort, wo "Schedule I.exe" liegt).
+   Es kommen die Ordner Mods, UserLibs und AutoTranslator dazu.
+3. Spiel starten. Es ist sofort deutsch.
+
+Wichtig
+-------
+- Nicht zusammen mit einer anderen Übersetzung für XUnity.AutoTranslator benutzen. Liegt schon eine im Ordner
+  AutoTranslator\Translation\de\Text, vorher herausnehmen.
+- Es wird nichts ins Internet geschickt: In der Config.ini ist kein Übersetzungsdienst eingetragen.
+- Texte, die noch fehlen, bleiben englisch. Meldet sie gern auf der Mod-Seite, am besten mit Bild.
+- Nach Spiel-Updates können neue Texte dazukommen, die dann erst mit der nächsten Fassung deutsch werden.
+
+Entfernen
+---------
+Die Ordner AutoTranslator, die Datei Mods\XUnity.AutoTranslator.Plugin.MelonMod.dll und die XUnity-Dateien
+samt ExIni.dll in UserLibs löschen.
+
+Enthaltene Fremdsoftware
+------------------------
+XUnity.AutoTranslator 5.4.5 von bbepis (MIT-Lizenz), siehe Tikiz-Deutsch-LICENSE-XUnity.AutoTranslator.txt.
+Die Datei XUnity.Common.dll ist für MelonLoader angepasst (TextMeshPro-Typnamen), sonst unverändert.
+
+Die Übersetzung selbst ist von Grund auf neu geschrieben. Quelle sind allein die englischen Texte des Spiels.
+
+github.com/tikiz-dev

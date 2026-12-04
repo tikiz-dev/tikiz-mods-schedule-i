@@ -1,0 +1,289 @@
+# Tikiz Deutsch für Schedule I: Hinweise, Meldungen und Beschriftungen, die im Spielcode stehen (04.12.2026).
+# Die Liste kommt aus Quelle\code-spieltexte.txt. Im Spiel gesehen ist davon bisher nur ein kleiner Teil.
+
+## Bausteine mit angehängtem Wert (allgemeine Regeln zuerst, sie werden zuletzt geprüft)
+sr:"^Waiting for (.+)$" ⇒ Warte auf $1
+sr:"^In use by (.+)$" ⇒ In Benutzung von $1
+sr:"^Already assigned to (.+)$" ⇒ Schon zugewiesen: $1
+sr:"^Already contains additive: (.+)$" ⇒ Enthält schon den Zusatz: $1
+sr:"^Assigned to (.+)$" ⇒ Zugewiesen: $1
+sr:"^Available at (.+)$" ⇒ Erhältlich bei $1
+sr:"^Cannot buy item: (.+)$" ⇒ Kauf nicht möglich: $1
+sr:"^Cannot order: (.+)$" ⇒ Bestellung nicht möglich: $1
+sr:"^Delivery from (.+)$" ⇒ Lieferung von $1
+sr:"^Purchase from (.+)$" ⇒ Kaufen bei $1
+sr:"^Ranked up to (.+)$" ⇒ Aufgestiegen zu $1
+sr:"^Select items to order from (.+)$" ⇒ Wähle Artikel zum Bestellen bei $1
+sr:"^Talk to (.+)$" ⇒ Mit $1 reden
+sr:"^Cover soil with (.+)$" ⇒ Erde bedecken mit $1
+sr:"^Hello, (.+)$" ⇒ Hallo, $1
+r:"^Accept chance: (.+)$" ⇒ Annahmechance: $1
+r:"^Amount selected: (.+)$" ⇒ Gewählte Menge: $1
+r:"^Base payment: (.+)$" ⇒ Grundbetrag: $1
+r:"^Payout: (.+)$" ⇒ Auszahlung: $1
+r:"^Temperature must be below (.+)$" ⇒ Die Temperatur muss unter $1 liegen
+r:"^You need at least (.+)$" ⇒ Du brauchst mindestens $1
+
+## Beschriftungen mit Doppelpunkt
+Big wins: ⇒ Große Gewinne:
+Small wins: ⇒ Kleine Gewinne:
+Mini wins: ⇒ Mini-Gewinne:
+Jackpots: ⇒ Jackpots:
+Modifiers: ⇒ Modifikatoren:
+Equipped Items: ⇒ In der Hand:
+Output: ⇒ Ergebnis:
+Unlocked: ⇒ Freigeschaltet:
+Bonus effects: ⇒ Bonuswirkungen:
+End time: ⇒ Endzeit:
+Enter Name: ⇒ Name eingeben:
+This is what they got: ⇒ Das haben sie bekommen:
+
+## Hinweise und Gründe
+Already contains shrooms ⇒ Enthält schon Pilze
+Already dead! ⇒ Schon tot!
+Already full ⇒ Schon voll
+Already offered today ⇒ Heute schon angeboten
+Already preparing a dead drop ⇒ Bereitet schon einen toten Briefkasten vor
+Already recently offered ⇒ Erst kürzlich angeboten
+Already waiting for a dead drop ⇒ Wartet schon auf einen toten Briefkasten
+Bin is full ⇒ Der Eimer ist voll
+Building is empty! ⇒ Das Gebäude ist leer!
+Can't be assigned to botanist ⇒ Kann keinem Gärtner zugewiesen werden
+Can't place ⇒ Hier nicht platzierbar
+Cannot equip ⇒ Kann nicht in die Hand genommen werden
+Contains items ⇒ Enthält Gegenstände
+Contains mushrooms ⇒ Enthält Pilze
+Currently cooking ⇒ Kocht gerade
+Currently in use ⇒ Wird gerade benutzt
+Delivery already in progress ⇒ Es läuft schon eine Lieferung
+Destination has no capacity for item! ⇒ Am Ziel ist kein Platz für den Gegenstand!
+Source does not have enough capacity for item! Item will be lost. ⇒ Am Start ist nicht genug Platz für den Gegenstand! Er geht verloren.
+In use ⇒ In Benutzung
+In use by workers ⇒ Von Mitarbeitern benutzt
+Insufficient ⇒ Zu wenig
+Insufficient funds ⇒ Nicht genug Geld
+Insufficient trust ⇒ Nicht genug Vertrauen
+Item can not be picked up! ⇒ Der Gegenstand lässt sich nicht aufheben!
+Mushroom bed already has a colony assigned! ⇒ Dem Pilzbeet ist schon eine Kolonie zugewiesen!
+Must be filled with soil ⇒ Muss mit Erde gefüllt sein
+Must be filled with substrate ⇒ Muss mit Substrat gefüllt sein
+No mushrooms ⇒ Keine Pilze
+Not accepting orders ⇒ Nimmt keine Bestellungen an
+Not enough space in output slot ⇒ Nicht genug Platz im Ausgabefach
+Nothing equipped ⇒ Nichts in der Hand
+Order too large ⇒ Bestellung zu groß
+Out of stock ⇒ Ausverkauft
+Output is full ⇒ Ausgabe ist voll
+Output slot does not have enough space ⇒ Im Ausgabefach ist nicht genug Platz
+Output slot is full! ⇒ Das Ausgabefach ist voll!
+Press not ready to begin packaging! ⇒ Die Presse ist noch nicht bereit zum Verpacken!
+Product must be packaged ⇒ Die Ware muss verpackt sein
+Seat is already occupied ⇒ Der Platz ist schon besetzt
+Spray bottle empty ⇒ Sprühflasche leer
+Watering can empty ⇒ Gießkanne leer
+The business is already at maximum laundering capacity. ⇒ Das Geschäft wäscht schon so viel Geld, wie es kann.
+There's no materials ⇒ Es ist kein Material da
+This delivery has arrived and is ready to be unloaded. ⇒ Diese Lieferung ist angekommen und kann ausgeladen werden.
+This delivery is currently in transit. ⇒ Diese Lieferung ist unterwegs.
+This is the vehicle you last drove. ⇒ Das ist das Fahrzeug, das du zuletzt gefahren hast.
+Unable to reach vending machine ⇒ Der Automat ist nicht erreichbar
+Unpackaged items won't fit! ⇒ Unverpackte Ware passt nicht hinein!
+Vehicle must be parked inside the shop ⇒ Das Fahrzeug muss in der Werkstatt stehen
+When performing tasks at stations, click and drag items to move them. ⇒ Bei der Arbeit an Stationen bewegst du Gegenstände durch Klicken und Ziehen.
+Calling off the agreement with the Benzies is irreversible.\n\nThey will immediately become hostile. ⇒ Die Abmachung mit den Benzies aufzukündigen, lässt sich nicht rückgängig machen.\n\nSie werden sofort feindselig.
+We're not working together any more - our agreement is off. ⇒ Wir arbeiten nicht mehr zusammen. Unsere Abmachung ist vorbei.
+
+## Aktionen
+Accept ⇒ Annehmen
+Activate sprinkler ⇒ Sprinkler einschalten
+Add Amount ⇒ Menge hinzufügen
+Add mushroom spawn ⇒ Pilzbrut hinzufügen
+Adjust ⇒ Anpassen
+Apply ⇒ Anwenden
+Build ⇒ Bauen
+Collect output ⇒ Fertige Ware entnehmen
+Combine ingredients in beaker ⇒ Zutaten im Becherglas mischen
+Combine ingredients in bowl ⇒ Zutaten in der Schüssel mischen
+Combine leaves and gasoline in cauldron ⇒ Blätter und Benzin im Kessel mischen
+Confirm Action ⇒ Aktion bestätigen
+Conversate ⇒ Unterhalten
+Create ⇒ Erstellen
+Customize ⇒ Anpassen
+Deactivate ⇒ Ausschalten
+Drop ⇒ Fallen lassen
+Fill watering can ⇒ Gießkanne füllen
+Inocculate grain bag ⇒ Körnerbeutel impfen
+Insert syringe into grain bag ⇒ Spritze in den Körnerbeutel stechen
+Insert the expected products here ⇒ Leg hier die erwartete Ware ein
+Lower boiling flask ⇒ Siedekolben absenken
+Raise boiling flask above burner ⇒ Siedekolben über den Brenner heben
+Make ⇒ Herstellen
+Manage ⇒ Verwalten
+Manage business ⇒ Geschäft verwalten
+Mist the target area ⇒ Zielbereich besprühen
+Pick Up Ball ⇒ Ball aufheben
+Place items onto tray ⇒ Leg die Sachen aufs Blech
+Place packaging in hopper ⇒ Verpackung in den Trichter legen
+Play ⇒ Spielen
+Pour mixture into boiling flask ⇒ Mischung in den Siedekolben gießen
+Pour mixture through filter ⇒ Mischung durch den Filter gießen
+Pour water over target ⇒ Wasser über das Ziel gießen
+Press E to resume interaction ⇒ E drücken, um weiterzumachen
+Press E to start interaction ⇒ E drücken, um zu beginnen
+Purchase Cuke ⇒ Cuke kaufen
+Put Out Cigarette ⇒ Zigarette ausdrücken
+Remove syringe cap ⇒ Kappe von der Spritze abziehen
+Seal packaging ⇒ Verpackung verschließen
+Select source ⇒ Start wählen
+Shake Hands ⇒ Hand geben
+Shoot ⇒ Schießen
+Sit Down ⇒ Hinsetzen
+Stand Up ⇒ Aufstehen
+Start burner ⇒ Brenner anzünden
+Start mixing machine ⇒ Mischmaschine starten
+Stir mixture ⇒ Mischung umrühren
+Switch off ⇒ Ausschalten
+Switch on ⇒ Einschalten
+Throw ⇒ Werfen
+Trade for RDX ⇒ Gegen RDX tauschen
+Upgrade ⇒ Aufrüsten
+Use Vending Machine ⇒ Automaten benutzen
+Use jukebox ⇒ Jukebox benutzen
+Use spray can ⇒ Sprühdose benutzen
+Use tap ⇒ Wasserhahn benutzen
+View avatar ⇒ Figur ansehen
+Wait ⇒ Warten
+Wait for the mixture to finish cooking ⇒ Warte, bis die Mischung fertig gekocht ist
+Hold RMB to aim down the sight ⇒ Rechte Maustaste halten zum Zielen
+Click an entity to set it as the route destination ⇒ Klick ein Objekt an, um es als Ziel der Route festzulegen
+Click an entity to set it as the route source ⇒ Klick ein Objekt an, um es als Start der Route festzulegen
+
+## Zustände und Meldungen
+Applying display settings... ⇒ Anzeigeeinstellungen werden übernommen ...
+Arrested ⇒ Verhaftet
+Authenticating... ⇒ Anmeldung läuft ...
+Being searched... ⇒ Wird durchsucht ...
+Blackjack! ⇒ Blackjack!
+Busy ⇒ Beschäftigt
+Cooking in progress... ⇒ Kocht gerade ...
+Correct answer! ⇒ Richtig!
+Incorrect answer! ⇒ Falsch!
+Dead ⇒ Tot
+Dead Drop ⇒ Toter Briefkasten
+Dead drop ready ⇒ Toter Briefkasten bereit
+Dealing... ⇒ Deal läuft ...
+Delivery Arrived ⇒ Lieferung angekommen
+Expires ⇒ Läuft ab
+Expiring... ⇒ Läuft ab ...
+Fully grown ⇒ Ausgewachsen
+Headshot! ⇒ Kopfschuss!
+Meeting ended ⇒ Treffen beendet
+Mixing in progress ⇒ Mischt gerade
+New Customers Unlocked! ⇒ Neue Kunden freigeschaltet!
+Now available! ⇒ Jetzt verfügbar!
+Packaging done! ⇒ Fertig verpackt!
+Packed ⇒ Verpackt
+Playing! ⇒ Spielt!
+Pouring liquid... ⇒ Flüssigkeit wird eingefüllt ...
+Ready ⇒ Bereit
+Ready to begin cooking ⇒ Bereit zum Kochen
+Ready to finish ⇒ Bereit zum Abschließen
+Received ⇒ Erhalten
+Repairing... ⇒ Wird repariert ...
+Report submission already in progress. Please wait. ⇒ Die Meldung wird schon gesendet. Bitte warten.
+Report submitted successfully! ⇒ Meldung erfolgreich gesendet!
+Sewer unlocked! ⇒ Kanalisation freigeschaltet!
+Shrooms discovered ⇒ Pilze entdeckt
+Submitting report... ⇒ Meldung wird gesendet ...
+Submitting... ⇒ Wird gesendet ...
+Uploading attachments... ⇒ Anhänge werden hochgeladen ...
+Waiting for auth... ⇒ Warte auf Anmeldung ...
+Waiting for other players... ⇒ Warte auf andere Spieler ...
+Waiting for others... ⇒ Warte auf die anderen ...
+Your vote has been recorded. ⇒ Deine Stimme wurde gezählt.
+
+## Beschriftungen
+Businesses ⇒ Geschäfte
+Capacity ⇒ Kapazität
+Cartel dealer ⇒ Kartell-Dealer
+Clubs ⇒ Kreuz
+Diamonds ⇒ Karo
+Hearts ⇒ Herz
+Spades ⇒ Pik
+Crimes recorded ⇒ Erfasste Straftaten
+Current ⇒ Aktuell
+Easy ⇒ Leicht
+Hard ⇒ Schwer
+Employee ⇒ Mitarbeiter
+Favorites ⇒ Favoriten
+Free ⇒ Gratis
+Generosity Bonus ⇒ Bonus Großzügigkeit
+Quick Delivery Bonus ⇒ Bonus Schnelle Lieferung
+Rainy Bonus ⇒ Regenbonus
+Help ⇒ Hilfe
+Higher ⇒ Höher
+Item ⇒ Gegenstand
+Loading dock ⇒ Laderampe
+Officer ⇒ Officer
+Oops ⇒ Ups
+Owned Vehicle ⇒ Eigenes Fahrzeug
+Player ⇒ Spieler
+Potential Customer ⇒ Möglicher Kunde
+Potential Dealer ⇒ Möglicher Dealer
+Quest ⇒ Aufgabe
+Singleplayer ⇒ Einzelspieler
+Trust ⇒ Vertrauen
+Unallowed Items ⇒ Verbotene Gegenstände
+Vehicle repaint ⇒ Umlackierung
+Very Low ⇒ Sehr niedrig
+
+## Straftaten
+Assault ⇒ Körperverletzung
+Assault with a deadly weapon ⇒ Angriff mit einer tödlichen Waffe
+Brandishing a weapon ⇒ Offenes Tragen einer Waffe
+Discharge of a firearm in a public place ⇒ Schusswaffengebrauch in der Öffentlichkeit
+Drug trafficking ⇒ Drogenhandel
+Possession of controlled substances ⇒ Besitz von Betäubungsmitteln
+Possession of high-severity drug ⇒ Besitz einer harten Droge
+Possession of low-severity drug ⇒ Besitz einer weichen Droge
+Possession of moderate-severity drug ⇒ Besitz einer mittelschweren Droge
+Theft ⇒ Diebstahl
+Transporting illicit items ⇒ Transport illegaler Gegenstände
+Vandalism ⇒ Vandalismus
+Vehicular assault ⇒ Angriff mit einem Fahrzeug
+
+## Gesprächszeilen
+Alright ⇒ Alles klar
+Follow me, I need to grab it first ⇒ Komm mit, ich muss es erst holen
+Get out of here ⇒ Verschwinde
+How do I grow shrooms? ⇒ Wie züchte ich Pilze?
+I haven't been assigned anything ⇒ Mir wurde nichts zugewiesen
+I haven't been assigned to any stations or routes. ⇒ Mir wurden keine Stationen oder Routen zugewiesen.
+I haven't been paid yet ⇒ Ich wurde noch nicht bezahlt
+I need to order a dead drop ⇒ Ich möchte einen toten Briefkasten bestellen
+I need to trade some items ⇒ Ich möchte ein paar Sachen tauschen
+No, sorry ⇒ Nein, tut mir leid
+Thanks buddy ⇒ Danke, Kumpel
+We need to meet up ⇒ Wir müssen uns treffen
+
+## Funde aus dem großen Testspielstand
+r:"^(\d+) hours$" ⇒ $1 Stunden
+r:"^(\d+) hour$" ⇒ $1 Stunde
+r:"^(\d+)h$" ⇒ $1 Std.
+sr:"^I need a dead drop: (.+)$" ⇒ Ich brauche einen toten Briefkasten: $1
+Deliver X to Hyland Manor ⇒ Liefere X zu Hyland Manor
+Buy 1x watering can ⇒ Kauf 1x Gießkanne
+Buy 1x grow tent ⇒ Kauf 1x Growzelt
+Buy 1x plant trimmers ⇒ Kauf 1x Gartenschere
+Buy 1x packaging station ⇒ Kauf 1x Verpackungsstation
+Buy 10x baggies ⇒ Kauf 10x Tütchen
+Message Shirley about buying some pseudo ⇒ Schreib Shirley wegen Pseudo
+Unlock Chloe, Ludwig, or Beth as customers ⇒ Schalte Chloe, Ludwig oder Beth als Kunden frei
+paid off ⇒ bezahlt
+## Zustand einer Aufgabe im Journal
+Active ⇒ Aktiv
+Inactive ⇒ Inaktiv
+Completed ⇒ Abgeschlossen
+Failed ⇒ Fehlgeschlagen
+Expired ⇒ Abgelaufen
+Cancelled ⇒ Abgebrochen

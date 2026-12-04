@@ -1,0 +1,519 @@
+# Tikiz Deutsch für Schedule I: Nachträge aus dem ersten Test im Spiel (04.12.2026) und Texte aus dem Spielcode
+
+## Laden, Speichern, Lobby
+Loading world... ⇒ Welt wird geladen...
+Loading data... ⇒ Daten werden geladen...
+Spawning player... ⇒ Figur wird abgesetzt...
+Initializing... ⇒ Wird vorbereitet...
+Today ⇒ Heute
+Yesterday ⇒ Gestern
+r:"^(\d+) days ago$" ⇒ Vor $1 Tagen
+r:"^(\d+) day ago$" ⇒ Vor $1 Tag
+r:"^Last save was (\d+) seconds? ago$" ⇒ Zuletzt gespeichert vor $1 Sek.
+r:"^Last save was (\d+) minutes? ago$" ⇒ Zuletzt gespeichert vor $1 Min.
+r:"^Last save was (\d+) hours? ago$" ⇒ Zuletzt gespeichert vor $1 Std.
+r:"^(\d+) seconds since last save$" ⇒ $1 Sekunden seit dem letzten Speichern
+Game saved! ⇒ Spiel gespeichert!
+Save ⇒ Speichern
+Save game ⇒ Spiel speichern
+Save complete! ⇒ Gespeichert!
+Can't save during tutorial ⇒ In der Einführung kann nicht gespeichert werden
+Only host can save ⇒ Nur der Gastgeber kann speichern
+Only the host can start the game. ⇒ Nur der Gastgeber kann das Spiel starten.
+Host left the game ⇒ Der Gastgeber hat das Spiel verlassen
+Host exited game ⇒ Der Gastgeber hat das Spiel beendet
+Exited Game ⇒ Spiel verlassen
+Not friends with host ⇒ Nicht mit dem Gastgeber befreundet
+Lobby already at max capacity! ⇒ Die Lobby ist schon voll!
+Waiting for host to finish loading... ⇒ Warte, bis der Gastgeber geladen hat...
+Authenticating with host... ⇒ Anmeldung beim Gastgeber...
+In use by other player ⇒ Wird von einem Mitspieler benutzt
+Someone is in the vehicle ⇒ Jemand sitzt im Fahrzeug
+Export Save File ⇒ Spielstand exportieren
+Import Save File ⇒ Spielstand importieren
+r:"^Warning: This will overwrite the current save in slot (\d+) \((.*)\)$" ⇒ Achtung: Das überschreibt den Spielstand in Platz $1 ($2)
+Your vote has been recorded.\n Thank you! ⇒ Deine Stimme wurde gezählt.\nDanke!
+^ If enabled, loading an existing save on a new version of the game will automatically generate a backup. ⇒ ^ Ist das an, wird beim Laden eines Spielstands in einer neuen Spielversion automatisch eine Sicherung angelegt.
+
+## Einstellungen (Auswahlwerte)
+Fullscreen Window ⇒ Vollbild (Fenster)
+Exclusive Fullscreen ⇒ Vollbild (exklusiv)
+Windowed ⇒ Fenster
+Quality Settings ⇒ Qualität
+High ⇒ Hoch
+Medium ⇒ Mittel
+Very High ⇒ Sehr hoch
+Off ⇒ Aus
+Press ⇒ Drücken
+Hold ⇒ Halten
+Toggle ⇒ Umschalten
+Units ⇒ Einheiten
+Metric ⇒ Metrisch
+Imperial ⇒ Imperial
+Weather ⇒ Wetter
+Dialogue ⇒ Dialoge
+Texts ⇒ Nachrichten
+Control ⇒ Strg
+Keyboard and Mouse ⇒ Tastatur und Maus
+
+## Figur
+Body ⇒ Körper
+Eyebrows ⇒ Augenbrauen
+Clothing ⇒ Kleidung
+Neutral ⇒ Neutral
+Slight Smile ⇒ Leichtes Lächeln
+Slight Pout ⇒ Leichter Schmollmund
+Smug Pout ⇒ Süffisanter Schmollmund
+Agitated ⇒ Aufgebracht
+Swirly Mustache ⇒ Zwirbelbart
+Side-part Bob ⇒ Bob mit Seitenscheitel
+Cut ⇒ Schnitt
+
+## Handy und Anzeigen
+Unknown ⇒ Unbekannt
+Dealers ⇒ Dealer
+Deliveries ⇒ Lieferungen
+No recent purchases ⇒ Noch keine Käufe
+Money Management ⇒ Geld im Griff
+Moving Up ⇒ Auf dem Weg nach oben
+Unfavourable Agreements ⇒ Ungünstige Abmachungen
+Dodgy Dealing ⇒ Krumme Geschäfte
+We Need To Cook ⇒ Wir müssen kochen
+Mixing Mania ⇒ Mischfieber
+Getting Started ⇒ Erste Schritte
+Packin' ⇒ Einpacken
+Gearing Up ⇒ Ausrüsten
+Required ⇒ Benötigt
+Floor ⇒ Boden
+Note ⇒ Zettel
+Description ⇒ Beschreibung
+PREVIEW ⇒ VORSCHAU
+OWNED ⇒ IM BESITZ
+UNLOCK ⇒ FREISCHALTEN
+Total: ⇒ Summe:
+Level: ⇒ Stufe:
+Sell ⇒ Verkaufen
+Wanted ⇒ Gesucht
+Host ⇒ Gastgeber
+CLIPBOARD ⇒ KLEMMBRETT
+Curfew Bonus ⇒ Bonus Ausgangssperre
+Exceeded Quality Bonus ⇒ Bonus für bessere Qualität
+Cash Deposit ⇒ Bareinzahlung
+Cash Withdrawal ⇒ Barabhebung
+DEPOSIT ALL ⇒ ALLES EINZAHLEN
+Monday ⇒ Montag
+Tuesday ⇒ Dienstag
+Wednesday ⇒ Mittwoch
+Thursday ⇒ Donnerstag
+Friday ⇒ Freitag
+Saturday ⇒ Samstag
+Sunday ⇒ Sonntag
+sr:"^(\d+:\d{2} [AP]M) (Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)$" ⇒ $2, $1
+sr:"^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), Day (\d+)$" ⇒ $1, Tag $2
+CURFEW TONIGHT 9PM - 5AM ⇒ HEUTE AUSGANGSSPERRE 21–5 Uhr
+CURFEW TONIGHT\n9PM - 5AM ⇒ HEUTE AUSGANGSSPERRE\n21–5 Uhr
+CURFEW ACTIVE\n UNTIL 5AM ⇒ AUSGANGSSPERRE\nBIS 5 Uhr
+Police curfew starting soon ⇒ Die Ausgangssperre beginnt bald
+Police are nearby! ⇒ Polizei in der Nähe!
+Only open after 6PM ⇒ Erst ab 18 Uhr geöffnet
+r:"^(\d+)hr (\d+)m$" ⇒ $1 Std. $2 Min.
+r:"^(\d+)hr (\d+)$" ⇒ $1 Std. $2
+r:"^(\d+) min$" ⇒ $1 Min.
+r:"^(\d+) mins$" ⇒ $1 Min.
+r:"^(\d+) mins left$" ⇒ noch $1 Min.
+r:"^(\d+) mins remaining$" ⇒ noch $1 Min.
+r:"^(\d+) Hrs$" ⇒ $1 Std.
+r:"^(\d+) hrs$" ⇒ $1 Std.
+r:"^(\d+)% chance of success$" ⇒ $1 % Erfolgschance
+r:"^Fair price: (.+)$" ⇒ Fairer Preis: $1
+r:"^Suggested: (.+)$" ⇒ Empfohlen: $1
+r:"^Market Value: (.+)$" ⇒ Marktwert: $1
+r:"^Potential value: (.+)$" ⇒ Möglicher Wert: $1
+r:"^Total: (.+)$" ⇒ Summe: $1
+r:"^Total Cost: (.+)$" ⇒ Gesamtkosten: $1
+r:"^Confirm \((.+)\)$" ⇒ Bestätigen ($1)
+r:"^Purchase \((.+)\)$" ⇒ Kaufen ($1)
+r:"^DEPOSIT (.+)$" ⇒ $1 EINZAHLEN
+r:"^WITHDRAW (.+)$" ⇒ $1 ABHEBEN
+r:"^ALL \((.+)\)$" ⇒ ALLES ($1)
+r:"^You have deposited (.+)$" ⇒ Du hast $1 eingezahlt
+r:"^You have withdrawn (.+)$" ⇒ Du hast $1 abgehoben
+sr:"^Unlocks at (.+)$" ⇒ Ab Rang $1
+sr:"^(Street Rat|Hoodlum|Peddler|Hustler|Bagman|Enforcer|Shot Caller|Block Boss|Underlord|Baron|Kingpin) (I|II|III|IV|V)$" ⇒ $1 $2
+sr:"^(STREET RAT|HOODLUM|PEDDLER|HUSTLER|BAGMAN|ENFORCER|SHOT CALLER|BLOCK BOSS|UNDERLORD|BARON|KINGPIN) (I|II|III|IV|V)$" ⇒ $1 $2
+Street Rat ⇒ Straßenratte
+Hoodlum ⇒ Gauner
+Peddler ⇒ Kleindealer
+Hustler ⇒ Macher
+Bagman ⇒ Geldbote
+Enforcer ⇒ Vollstrecker
+Shot Caller ⇒ Strippenzieher
+Block Boss ⇒ Blockboss
+Underlord ⇒ Unterboss
+Baron ⇒ Baron
+Kingpin ⇒ Kingpin
+STREET RAT ⇒ STRASSENRATTE
+HOODLUM ⇒ GAUNER
+PEDDLER ⇒ KLEINDEALER
+HUSTLER ⇒ MACHER
+BAGMAN ⇒ GELDBOTE
+ENFORCER ⇒ VOLLSTRECKER
+SHOT CALLER ⇒ STRIPPENZIEHER
+BLOCK BOSS ⇒ BLOCKBOSS
+UNDERLORD ⇒ UNTERBOSS
+BARON ⇒ BARON
+KINGPIN ⇒ KINGPIN
+sr:"^Reduce cartel influence in (\w+) to\s+to unlock this region$" ⇒ Senke den Einfluss des Kartells in $1 auf\n\n\num diese Region freizuschalten
+Reach rank    \n\n\nto unlock this region ⇒ Erreiche Rang\n\n\num diese Region freizuschalten
+sr:"^Cartel [Ii]nfluence in (.+)$" ⇒ Einfluss des Kartells in $1
+sr:"^Benzies' Influence In (.+)$" ⇒ Einfluss der Benzies in $1
+sr:"^•\s+(.+?)(\s*)\z" ⇒ • $1$2
+
+## Deals
+sr:"^Deal for (.+?)(<color=[^>]+>) \(Begins in (\d+) hrs\)</color>$" ⇒ Deal mit $1$2 (beginnt in $3 Std.)</color>
+sr:"^Deal for (.+?)(<color=[^>]+>) \(Begins in (\d+) mins?\)</color>$" ⇒ Deal mit $1$2 (beginnt in $3 Min.)</color>
+sr:"^Deal for (.+?)(<color=[^>]+>) \(Expires in (\d+) hrs\)</color>$" ⇒ Deal mit $1$2 (läuft in $3 Std. ab)</color>
+sr:"^Deal for (.+?)(<color=[^>]+>) \(Expires in (\d+) mins?\)</color>$" ⇒ Deal mit $1$2 (läuft in $3 Min. ab)</color>
+sr:"^Deal for ([^<]+)$" ⇒ Deal mit $1
+sr:"^Deal [Cc]ompleted for (.+)$" ⇒ Deal abgeschlossen: $1
+sr:"^Deal [Cc]ompleted for the (.+)$" ⇒ Deal abgeschlossen: $1
+<color=#FF6455>Deal Expired</color> ⇒ <color=#FF6455>Deal abgelaufen</color>
+<color=#FF6455>Quest Expired</color> ⇒ <color=#FF6455>Auftrag abgelaufen</color>
+<color=#FFB43C>Deal Expiring Soon</color> ⇒ <color=#FFB43C>Deal läuft bald ab</color>
+<color=#FFB43C>Quest Expiring Soon</color> ⇒ <color=#FFB43C>Auftrag läuft bald ab</color>
+Offer Deal ⇒ Deal anbieten
+Offer Free Sample ⇒ Gratisprobe anbieten
+Can I interest you in a free sample? ⇒ Darf ich dir eine Gratisprobe anbieten?
+You wanna buy something? ⇒ Willst du was kaufen?
+Counter offer already sent ⇒ Gegenangebot schon geschickt
+Customer already has a pending offer ⇒ Der Kunde hat schon ein offenes Angebot
+Customer already has a contract! ⇒ Der Kunde hat schon einen Deal!
+Customer recently completed a deal ⇒ Der Kunde hat gerade erst einen Deal abgeschlossen
+Customer expectations not met ⇒ Erwartungen des Kunden nicht erfüllt
+Product type not wanted ⇒ Dieses Produkt will der Kunde nicht
+Product listing changed too recently ⇒ Das Angebot wurde gerade erst geändert
+Only 1 sample product is required ⇒ Für eine Probe reicht 1 Stück
+You are providing more items than required. ⇒ Du gibst mehr als nötig.
+Mutual relationship too low ⇒ Gemeinsame Beziehung zu schwach
+You can complete deals any time within the window you choose. For now, choose the morning window. ⇒ Einen Deal kannst du jederzeit im gewählten Zeitfenster abschließen. Wähle fürs Erste das Fenster am Morgen.
+Unlock this dealer by reaching 'friendly' with one of their connections. ⇒ Schalte diesen Dealer frei, indem du bei einem seiner Kontakte "Freundlich" erreichst.
+Unlock this supplier by reaching 'friendly' with one of their connections. ⇒ Schalte diesen Lieferanten frei, indem du bei einem seiner Kontakte "Freundlich" erreichst.
+This dealer is ready to be hired. Go to them and pay their signing free to recruit them. ⇒ Dieser Dealer kann angeworben werden. Geh zu ihm und zahl das Handgeld.
+Do you want to work for me as a distributor? ⇒ Willst du für mich als Dealer arbeiten?
+How do I assign customers to you? ⇒ Wie weise ich dir Kunden zu?
+I need to transfer you to another property ⇒ Ich muss dich in eine andere Immobilie versetzen
+Ok boss, I'll head over there shortly. ⇒ Okay, Boss, ich mach mich gleich auf den Weg.
+Hi boss, what do you need? ⇒ Hi Boss, was brauchst du?
+Thanks boss ⇒ Danke, Boss
+Why aren't you working? ⇒ Warum arbeitest du nicht?
+Your services are no longer required. ⇒ Deine Dienste werden nicht mehr gebraucht.
+Sorry boss, my shift ends at 4AM. ⇒ Sorry, Boss, meine Schicht endet um 4 Uhr.
+I haven't been assigned a locker ⇒ Mir ist kein Spind zugewiesen
+I haven't been assigned any trash cans ⇒ Mir sind keine Mülleimer zugewiesen
+I haven't been assigned any stations ⇒ Mir sind keine Stationen zugewiesen
+I haven't been assigned any pots or drying racks ⇒ Mir sind keine Töpfe oder Trockengestelle zugewiesen
+I need one of my assigned stations to have enough product and packaging to get to work. ⇒ An einer meiner Stationen müssen genug Ware und Verpackung liegen, damit ich loslegen kann.
+I don't have any shroom spawn to mix into my assigned mushroom beds. ⇒ Ich hab keine Pilzbrut für meine Pilzbeete.
+Make sure I have shroom spawn my supplies stash. ⇒ Sorg dafür, dass in meinem Vorratslager Pilzbrut liegt.
+Make sure I have the right seeds in my supplies stash. ⇒ Sorg dafür, dass in meinem Vorratslager die richtigen Samen liegen.
+Make sure there's soil in my supplies stash. ⇒ Sorg dafür, dass in meinem Vorratslager Erde liegt.
+There are empty pots, but I don't have any soil to pour. ⇒ Es gibt leere Töpfe, aber ich hab keine Erde zum Einfüllen.
+There is a pot ready for sowing, but I don't have any seeds for it. ⇒ Ein Topf ist bereit zur Aussaat, aber ich hab keine Samen dafür.
+There is a plant ready for harvest, but it has no destination or it's destination is full. ⇒ Eine Pflanze ist erntereif, aber sie hat kein Ziel oder das Ziel ist voll.
+There is a mushroom colony ready for harvest, but it has no destination or it's destination is full. ⇒ Eine Pilzkolonie ist erntereif, aber sie hat kein Ziel oder das Ziel ist voll.
+There's nothing for me to do right now. ⇒ Für mich gibt es gerade nichts zu tun.
+Use your management clipboard to assign a destination for each of my mushroom beds, and make sure the destination isn't full. ⇒ Leg mit dem Klemmbrett für jedes meiner Pilzbeete ein Ziel fest und achte darauf, dass es nicht voll ist.
+Use your management clipboard to assign a destination for each of my pots, and make sure the destination isn't full. ⇒ Leg mit dem Klemmbrett für jeden meiner Töpfe ein Ziel fest und achte darauf, dass es nicht voll ist.
+Use your management clipboard to assign a supplies stash to me, then make sure there's soil in it. ⇒ Weise mir mit dem Klemmbrett ein Vorratslager zu und sorg dafür, dass Erde darin liegt.
+Use your management clipboards to assign a supplies stash to me, and make sure it contains shroom spawn. ⇒ Weise mir mit dem Klemmbrett ein Vorratslager zu und sorg dafür, dass Pilzbrut darin liegt.
+Use your management clipboards to assign a supplies stash to me, and make sure it contains the right seeds. ⇒ Weise mir mit dem Klemmbrett ein Vorratslager zu und sorg dafür, dass die richtigen Samen darin liegen.
+You can use your management clipboard to assign me a locker. ⇒ Einen Spind weist du mir mit dem Klemmbrett zu.
+You can use your management clipboards to assign me pots, growing racks, etc. ⇒ Töpfe, Gestelle und so weiter weist du mir mit dem Klemmbrett zu.
+You can use your management clipboards to assign stations or routes to me. ⇒ Stationen oder Routen weist du mir mit dem Klemmbrett zu.
+You can use your management clipboards to assign stations to me. ⇒ Stationen weist du mir mit dem Klemmbrett zu.
+You can use your management clipboards to assign trash cans to me. ⇒ Mülleimer weist du mir mit dem Klemmbrett zu.
+This trash can is not usable by cleaners. ⇒ Diesen Mülleimer können Putzkräfte nicht benutzen.
+Employee is about to place an item here ⇒ Ein Mitarbeiter legt hier gleich etwas ab
+r:"^Employee limit reached \((.+)\)$" ⇒ Mitarbeitergrenze erreicht ($1)
+I want to pay off my debt ⇒ Ich will meine Schulden bezahlen
+I'd like to repaint my vehicle ⇒ Ich möchte mein Fahrzeug umlackieren lassen
+My vehicle is stuck ⇒ Mein Fahrzeug steckt fest
+You have no vehicle to recover ⇒ Du hast kein Fahrzeug, das geborgen werden könnte
+Do you have a sewer key? ⇒ Hast du einen Kanalschlüssel?
+None of your business! ⇒ Das geht dich nichts an!
+Mick doesn't want to do business with you right now. ⇒ Mick will gerade keine Geschäfte mit dir machen.
+Waiting for a rival dealer. ⇒ Wartet auf einen Dealer der Konkurrenz.
+Thanks, here's what you asked for. ⇒ Danke, hier ist, was du wolltest.
+Thanks. I'll now check your vehicle. ⇒ Danke. Jetzt sehe ich mir dein Fahrzeug an.
+You get out alright? Best not to talk over your mobile phone. Go find a payphone.\n- U.N. ⇒ Gut rausgekommen? Besser nicht übers Handy reden. Such eine Telefonzelle.\n- U.N.
+Most legal shops will only accept <h1>card payments</h>, while most illegal shops only take cash. Visit an <h1>ATM</h> to deposit and withdraw cash. ⇒ Die meisten legalen Läden nehmen nur <h1>Kartenzahlung</h>, die meisten illegalen nur Bargeld. An einem <h1>Geldautomaten</h> zahlst du Bargeld ein und hebst es ab.
+Your <h1>online balance</h> is displayed in the top right corner. ⇒ Dein <h1>Kontostand</h> steht oben rechts.
+Place <color=#4CB0FF>packaged product</color> here and the dealer will sell it to assigned customers ⇒ Leg <color=#4CB0FF>verpackte Ware</color> hier hinein, der Dealer verkauft sie an seine zugewiesenen Kunden
+
+## Vergehen
+Evading arrest ⇒ Flucht vor der Festnahme
+Violating curfew ⇒ Verstoß gegen die Ausgangssperre
+Attempting to sell illicit items ⇒ Versuchter Verkauf illegaler Ware
+Failure to comply with police instruction ⇒ Missachtung einer polizeilichen Anweisung
+r:"^(\d+x) failure to comply with police instruction$" ⇒ $1 Missachtung einer polizeilichen Anweisung
+
+## Geld und Inventar
+Insufficient balance ⇒ Kontostand reicht nicht
+Insufficient cash ⇒ Nicht genug Bargeld
+Insufficient cash. Visit an ATM to withdraw cash. ⇒ Nicht genug Bargeld. Heb an einem Geldautomaten etwas ab.
+Insufficient online balance ⇒ Kontostand reicht nicht
+Insufficient online balance. Visit an ATM to deposit cash. ⇒ Kontostand reicht nicht. Zahl an einem Geldautomaten Bargeld ein.
+Insufficient inventory space ⇒ Nicht genug Platz im Inventar
+Not enough cash ⇒ Nicht genug Bargeld
+Inventory Full ⇒ Inventar voll
+Inventory full ⇒ Inventar voll
+Inventory is empty ⇒ Inventar ist leer
+Won't fit in inventory ⇒ Passt nicht ins Inventar
+Order won't fit in inventory ⇒ Die Bestellung passt nicht ins Inventar
+Order is too large for delivery vehicle ⇒ Die Bestellung ist zu groß für das Lieferfahrzeug
+Inventory won't fit everything. Some items will be placed on the pallets. ⇒ Ins Inventar passt nicht alles. Ein Teil kommt auf die Paletten.
+Vehicle won't fit everything. Some items will be placed on the pallets. ⇒ Ins Fahrzeug passt nicht alles. Ein Teil kommt auf die Paletten.
+Vehicle full ⇒ Fahrzeug voll
+Buy limit exceeded. ⇒ Kaufgrenze überschritten.
+Buy limit reached ⇒ Kaufgrenze erreicht
+Select amount to deposit ⇒ Betrag zum Einzahlen wählen
+Select amount to withdraw ⇒ Betrag zum Abheben wählen
+View inventory ⇒ Inventar ansehen
+Buy item ⇒ Kaufen
+r:"^(.+)'s Inventory$" ⇒ Inventar von $1
+r:"^(.+)'s [Ss]tash$" ⇒ Versteck von $1
+
+## Aktionen in der Welt
+Answer phone ⇒ Abheben
+Enter vehicle ⇒ Einsteigen
+Open Door ⇒ Tür öffnen
+Clean graffiti ⇒ Graffiti entfernen
+Edit Sign Message ⇒ Schildtext bearbeiten
+Harvest plant ⇒ Pflanze ernten
+Sow seed ⇒ Samen säen
+Insert soil ⇒ Erde einfüllen
+Dispense soil ⇒ Erde ausgeben
+Drop seed into hole ⇒ Samen ins Loch fallen lassen
+Already contains seed ⇒ Enthält schon einen Samen
+Contains plant ⇒ Enthält eine Pflanze
+Contains trash ⇒ Enthält Müll
+No plant ⇒ Keine Pflanze
+No plant in this pot ⇒ In diesem Topf ist keine Pflanze
+Soil type mismatch ⇒ Falsche Erde
+Use trimmers to harvest ⇒ Mit der Gartenschere ernten
+Use spray bottle for mushroom bed ⇒ Sprühflasche fürs Pilzbeet benutzen
+Break shroom spawn into small chunks ⇒ Pilzbrut in kleine Stücke brechen
+Use hammer to break up the product ⇒ Ware mit dem Hammer zerkleinern
+Use brick press ⇒ Blockpresse benutzen
+Rotate handle quickly to press product ⇒ Griff schnell drehen, um die Ware zu pressen
+Drag 20x product into input slots ⇒ Zieh 20x Ware in die Eingangsfächer
+Pour product into mould (0/20) ⇒ Ware in die Form füllen (0/20)
+r:"^Pour product into mould \((.+)\)$" ⇒ Ware in die Form füllen ($1)
+r:"^Pour into pot \((.+)\)$" ⇒ In den Topf füllen ($1)
+r:"^Mix the chunks into the soil \((.+)\)$" ⇒ Stücke unter die Erde mischen ($1)
+Open oven door ⇒ Ofentür öffnen
+Close oven door ⇒ Ofentür schließen
+Start oven ⇒ Ofen starten
+No ingredient in oven! ⇒ Keine Zutat im Ofen!
+Ingredient is not cookable ⇒ Diese Zutat lässt sich nicht kochen
+Place cookable item in ingredient slot ⇒ Leg etwas Kochbares ins Zutatenfach
+Insert ingredients and select a recipe ⇒ Zutaten einlegen und Rezept wählen
+Select Recipe ⇒ Rezept wählen
+Insert unpackaged product and mixing ingredient ⇒ Unverpackte Ware und Mischzutat einlegen
+Insert product + packaging into slots ⇒ Ware und Verpackung in die Fächer legen
+Insert product into packaging ⇒ Ware in die Verpackung füllen
+Insert packaged product into output ⇒ Verpackte Ware in den Ausgang legen
+Place product into packaging ⇒ Ware in die Verpackung legen
+Package product ⇒ Ware verpacken
+Station not ready to begin packaging! ⇒ Die Station ist noch nicht bereit zum Verpacken!
+Ready to collect product ⇒ Ware kann abgeholt werden
+Recipe product does not match this product. ⇒ Das Rezept passt nicht zu diesem Produkt.
+No product equipped ⇒ Keine Ware in der Hand
+No product to consume ⇒ Keine Ware zum Konsumieren
+No quality item equipped ⇒ Kein Gegenstand mit Qualität in der Hand
+No RDX in inventory ⇒ Kein RDX im Inventar
+Plant bomb ⇒ Bombe legen
+Picking up trash ⇒ Müll aufsammeln
+Wrong property ⇒ Falsche Immobilie
+Another property by this name already exists ⇒ Eine Immobilie mit diesem Namen gibt es schon
+Dark Soil ⇒ Dunkle Erde
+Dry Clay Soil ⇒ Trockene Lehmerde
+(Hold) Consume ⇒ (Halten) Konsumieren
+(Hold) Dump Contents ⇒ (Halten) Ausleeren
+(Hold) Jump ⇒ (Halten) Springen
+(Hold) Mount ⇒ (Halten) Aufsteigen
+(Hold) Restart ⇒ (Halten) Neustart
+(Hold) Smoke ⇒ (Halten) Rauchen
+(Hold) Snort ⇒ (Halten) Schnupfen
+
+## Casino
+Place your bet and press 'ready' ⇒ Einsatz setzen und "Bereit" drücken
+Increase bet ⇒ Einsatz erhöhen
+Decrease bet ⇒ Einsatz senken
+Dealer's turn... ⇒ Der Geber ist dran...
+Player turns... ⇒ Die Spieler sind dran...
+Your turn! ⇒ Du bist dran!
+Player 1 Wins! ⇒ Spieler 1 gewinnt!
+Player 2 Wins! ⇒ Spieler 2 gewinnt!
+What will the suit of the next card be? ⇒ Welche Farbe hat die nächste Karte?
+Will the next card be higher or lower? ⇒ Ist die nächste Karte höher oder niedriger?
+Will the next card be inside or outside? ⇒ Liegt die nächste Karte dazwischen oder außerhalb?
+Round 1\nPredict if the next card will be red or black.\nYou can also forfeit and cash out. ⇒ Runde 1\nSag voraus, ob die nächste Karte rot oder schwarz ist.\nDu kannst auch aufhören und dir den Gewinn auszahlen lassen.
+Round 2\nPredict if the next card will be higher or lower than the previous card.\nYou can also forfeit and cash out. ⇒ Runde 2\nSag voraus, ob die nächste Karte höher oder niedriger ist als die letzte.\nDu kannst auch aufhören und dir den Gewinn auszahlen lassen.
+Round 3\nPredict if the next card will be inside or outside the previous two cards (Ace counts as 11).\nYou can also forfeit and cash out. ⇒ Runde 3\nSag voraus, ob die nächste Karte zwischen den letzten beiden liegt oder außerhalb (Ass zählt 11).\nDu kannst auch aufhören und dir den Gewinn auszahlen lassen.
+Round 4\nPredict the suit of the next card.\nYou can also forfeit and cash out. ⇒ Runde 4\nSag die Farbe der nächsten Karte voraus.\nDu kannst auch aufhören und dir den Gewinn auszahlen lassen.
+r:"^Forfeit and collect (.+)$" ⇒ Aufhören und $1 mitnehmen
+
+## Gegenstände, die in der Namensliste fehlten
+Electric Plant Trimmers ⇒ Elektrische Gartenschere
+Packaging Station Mk II ⇒ Verpackungsstation Mk II
+PGR ⇒ PGR
+Wooden Square Table ⇒ Quadratischer Holztisch
+TV ⇒ Fernseher
+Toilet (Pre-owned) ⇒ Toilette (gebraucht)
+Black Rubber Mat (1x1) ⇒ Schwarze Gummimatte (1x1)
+Black Rubber Mat (2x2) ⇒ Schwarze Gummimatte (2x2)
+Black Rubber Mat (4x4) ⇒ Schwarze Gummimatte (4x4)
+Saucepan ⇒ Kochtopf
+Mesh Top ⇒ Netzshirt
+M1911 Magazine ⇒ M1911-Magazin
+Baby Blue (Liquid) ⇒ Baby Blue (flüssig)
+Biker Crank (Liquid) ⇒ Biker Crank (flüssig)
+Glass (Liquid) ⇒ Glass (flüssig)
+Meth (Liquid) ⇒ Meth (flüssig)
+Seizure-Inducing ⇒ Krampfauslösend
+Glowing ⇒ Leuchtend
+Locker ⇒ Spind
+Flashlight ⇒ Taschenlampe
+Regular Gas ⇒ Normalbenzin
+
+## Kategorien in den Läden
+Equipment ⇒ Ausrüstung
+Decoration ⇒ Dekoration
+Lighting ⇒ Beleuchtung
+Storage ⇒ Lager
+Ingredients ⇒ Zutaten
+Packaging ⇒ Verpackung
+
+## Ränge mit Stufe (ausgeschrieben, weil Muster in Mustern nicht greifen)
+Street Rat I ⇒ Straßenratte I
+STREET RAT I ⇒ STRASSENRATTE I
+Street Rat II ⇒ Straßenratte II
+STREET RAT II ⇒ STRASSENRATTE II
+Street Rat III ⇒ Straßenratte III
+STREET RAT III ⇒ STRASSENRATTE III
+Street Rat IV ⇒ Straßenratte IV
+STREET RAT IV ⇒ STRASSENRATTE IV
+Street Rat V ⇒ Straßenratte V
+STREET RAT V ⇒ STRASSENRATTE V
+Hoodlum I ⇒ Gauner I
+HOODLUM I ⇒ GAUNER I
+Hoodlum II ⇒ Gauner II
+HOODLUM II ⇒ GAUNER II
+Hoodlum III ⇒ Gauner III
+HOODLUM III ⇒ GAUNER III
+Hoodlum IV ⇒ Gauner IV
+HOODLUM IV ⇒ GAUNER IV
+Hoodlum V ⇒ Gauner V
+HOODLUM V ⇒ GAUNER V
+Peddler I ⇒ Kleindealer I
+PEDDLER I ⇒ KLEINDEALER I
+Peddler II ⇒ Kleindealer II
+PEDDLER II ⇒ KLEINDEALER II
+Peddler III ⇒ Kleindealer III
+PEDDLER III ⇒ KLEINDEALER III
+Peddler IV ⇒ Kleindealer IV
+PEDDLER IV ⇒ KLEINDEALER IV
+Peddler V ⇒ Kleindealer V
+PEDDLER V ⇒ KLEINDEALER V
+Hustler I ⇒ Macher I
+HUSTLER I ⇒ MACHER I
+Hustler II ⇒ Macher II
+HUSTLER II ⇒ MACHER II
+Hustler III ⇒ Macher III
+HUSTLER III ⇒ MACHER III
+Hustler IV ⇒ Macher IV
+HUSTLER IV ⇒ MACHER IV
+Hustler V ⇒ Macher V
+HUSTLER V ⇒ MACHER V
+Bagman I ⇒ Geldbote I
+BAGMAN I ⇒ GELDBOTE I
+Bagman II ⇒ Geldbote II
+BAGMAN II ⇒ GELDBOTE II
+Bagman III ⇒ Geldbote III
+BAGMAN III ⇒ GELDBOTE III
+Bagman IV ⇒ Geldbote IV
+BAGMAN IV ⇒ GELDBOTE IV
+Bagman V ⇒ Geldbote V
+BAGMAN V ⇒ GELDBOTE V
+Enforcer I ⇒ Vollstrecker I
+ENFORCER I ⇒ VOLLSTRECKER I
+Enforcer II ⇒ Vollstrecker II
+ENFORCER II ⇒ VOLLSTRECKER II
+Enforcer III ⇒ Vollstrecker III
+ENFORCER III ⇒ VOLLSTRECKER III
+Enforcer IV ⇒ Vollstrecker IV
+ENFORCER IV ⇒ VOLLSTRECKER IV
+Enforcer V ⇒ Vollstrecker V
+ENFORCER V ⇒ VOLLSTRECKER V
+Shot Caller I ⇒ Strippenzieher I
+SHOT CALLER I ⇒ STRIPPENZIEHER I
+Shot Caller II ⇒ Strippenzieher II
+SHOT CALLER II ⇒ STRIPPENZIEHER II
+Shot Caller III ⇒ Strippenzieher III
+SHOT CALLER III ⇒ STRIPPENZIEHER III
+Shot Caller IV ⇒ Strippenzieher IV
+SHOT CALLER IV ⇒ STRIPPENZIEHER IV
+Shot Caller V ⇒ Strippenzieher V
+SHOT CALLER V ⇒ STRIPPENZIEHER V
+Block Boss I ⇒ Blockboss I
+BLOCK BOSS I ⇒ BLOCKBOSS I
+Block Boss II ⇒ Blockboss II
+BLOCK BOSS II ⇒ BLOCKBOSS II
+Block Boss III ⇒ Blockboss III
+BLOCK BOSS III ⇒ BLOCKBOSS III
+Block Boss IV ⇒ Blockboss IV
+BLOCK BOSS IV ⇒ BLOCKBOSS IV
+Block Boss V ⇒ Blockboss V
+BLOCK BOSS V ⇒ BLOCKBOSS V
+Underlord I ⇒ Unterboss I
+UNDERLORD I ⇒ UNTERBOSS I
+Underlord II ⇒ Unterboss II
+UNDERLORD II ⇒ UNTERBOSS II
+Underlord III ⇒ Unterboss III
+UNDERLORD III ⇒ UNTERBOSS III
+Underlord IV ⇒ Unterboss IV
+UNDERLORD IV ⇒ UNTERBOSS IV
+Underlord V ⇒ Unterboss V
+UNDERLORD V ⇒ UNTERBOSS V
+Baron I ⇒ Baron I
+BARON I ⇒ BARON I
+Baron II ⇒ Baron II
+BARON II ⇒ BARON II
+Baron III ⇒ Baron III
+BARON III ⇒ BARON III
+Baron IV ⇒ Baron IV
+BARON IV ⇒ BARON IV
+Baron V ⇒ Baron V
+BARON V ⇒ BARON V
+Kingpin I ⇒ Kingpin I
+KINGPIN I ⇒ KINGPIN I
+Kingpin II ⇒ Kingpin II
+KINGPIN II ⇒ KINGPIN II
+Kingpin III ⇒ Kingpin III
+KINGPIN III ⇒ KINGPIN III
+Kingpin IV ⇒ Kingpin IV
+KINGPIN IV ⇒ KINGPIN IV
+Kingpin V ⇒ Kingpin V
+KINGPIN V ⇒ KINGPIN V
+
+## Weitere Funde aus dem zweiten Test
+Open ⇒ Öffnen
+Graffiti by ⇒ Graffiti von
+r:"^(\d+) of (\d+)$" ⇒ $1 von $2
+Offroad Skateboard $1500 ⇒ Gelände-Skateboard $1500
+Golden Skateboard $1500 ⇒ Goldenes Skateboard $1500
+Lightweight Board $500 ⇒ Leichtes Board $500
+Cruiser\n$500 ⇒ Cruiser\n$500
+Skateboard\n$250 ⇒ Skateboard\n$250
+Cheap Skateboard\n$75 ⇒ Billiges Skateboard\n$75

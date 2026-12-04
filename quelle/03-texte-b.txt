@@ -1,0 +1,349 @@
+# Tikiz Deutsch für Schedule I: Dialoge, Aufgaben, Tipps, Beschreibungen (Teil B, H bis R)
+
+Hold still - you are under arrest! ⇒ Stehen bleiben, du bist festgenommen!
+Hold still while I search you ⇒ Halt still, ich durchsuche dich
+Holds a small amount of water. Used to mist mushroom beds. ⇒ Fasst ein wenig Wasser. Zum Besprühen von Pilzbeeten.
+Holds water. ⇒ Fasst Wasser.
+Holy hell! ⇒ Heilige Scheiße!
+Holy shit! ⇒ Ach du Scheiße!
+Hopefully it stops raining soon... ⇒ Hoffentlich hört der Regen bald auf...
+How can I fix this? ⇒ Wie kriege ich das hin?
+How do I assign a supplies source? ⇒ Wie weise ich ein Vorratslager zu?
+How do I assign pots? ⇒ Wie weise ich Töpfe zu?
+How do I assign your locker? ⇒ Wie weise ich dir einen Spind zu?
+How do I pay you? ⇒ Wie bezahle ich dich?
+How do I select a seed for each pot? ⇒ Wie lege ich für jeden Topf den Samen fest?
+How do I specify the destination for each pot? ⇒ Wie lege ich für jeden Topf das Ziel fest?
+How much does it cost to hire someone? ⇒ Was kostet es, jemanden einzustellen?
+How much product do you need? ⇒ Wie viel Ware brauchst du?
+How much will you pay me? ⇒ Wie viel zahlst du mir?
+How's it goin' my man? ⇒ Na, wie läuft es, mein Freund?
+Howdy buddy. If you’re looking for protection, you’ve come to the right place. ⇒ Tach, Kumpel. Wenn du Schutz suchst, bist du hier genau richtig.
+Howdy, I'm Marco. If you're looking for a fresh paint job, or need your car towed, I'm the fella for the job. ⇒ Tach, ich bin Marco. Wenn du eine neue Lackierung willst oder dein Auto abgeschleppt werden muss, bin ich dein Mann.
+Howdy, buddy. You need somethin'? ⇒ Tach, Kumpel. Brauchst du was?
+However, I'd like to extend an offer. You will sell us product on an ongoing basis; 2-3 times per week. Large quantities and wholesale prices. ⇒ Ich möchte dir aber ein Angebot machen. Du verkaufst uns regelmäßig Ware, zwei- bis dreimal die Woche. Große Mengen zu Großhandelspreisen.
+Huge metal storage closet with loads of item slots. ⇒ Riesiger Metallschrank mit jeder Menge Fächern.
+Huh?! I'm getting the cops on you ⇒ Hä?! Ich hetz dir die Bullen auf den Hals
+Hyland Point was first established in 1903 thanks to the efforts of P.P. Hyland. ⇒ Hyland Point wurde 1903 auf Betreiben von P. P. Hyland gegründet.
+I HATE the rain! ⇒ Ich HASSE Regen!
+I also need some weed seeds ⇒ Ich brauche auch Grassamen
+I can do that, but digging holes on other people's property isn't exactly legal. That sort of job is gonna cost a premium. ⇒ Kann ich machen, aber auf fremden Grundstücken Löcher zu buddeln ist nicht gerade legal. So ein Job kostet extra.
+I can help you with that. What sort of employee are you looking for? ⇒ Da kann ich dir helfen. Was für einen Mitarbeiter suchst du?
+I dealt with the thief who kept stealing your supplies. ⇒ Ich hab mich um den Dieb gekümmert, der dir ständig die Vorräte geklaut hat.
+I don't know any pseudo suppliers, so you're on your own for this one. There ought to be someone in <h1>Westville</h> that can get you what you need. ⇒ Ich kenne keinen Lieferanten für Pseudo, da musst du allein durch. In <h1>Westville</h> sollte es jemanden geben, der dir besorgt, was du brauchst.
+I don't really like that... ⇒ Das gefällt mir nicht so...
+I don't think so. Nevermind ⇒ Eher nicht. Vergiss es
+I don't think so... ⇒ Eher nicht...
+I guess so ⇒ Denke schon
+I guess that's fine bro. When? ⇒ Passt schon, Bro. Wann?
+I guess that's fine. When? ⇒ Passt schon. Wann?
+I have a business proposition I would like to discuss with you. Meet me at the parking lot next to Taco Ticklers. I'll be in the black SUV. ⇒ Ich möchte dir ein Geschäft vorschlagen. Triff mich auf dem Parkplatz neben Taco Ticklers. Ich sitze im schwarzen SUV.
+I haven't had my fix in too long, I really need something right now bro. You got anything I can buy?? ⇒ Ich bin schon viel zu lange auf Entzug, ich brauch jetzt echt was, Bro. Hast du was zu verkaufen??
+I haven't had my fix in too long, I really need something right now. You got anything I can buy?? ⇒ Ich bin schon viel zu lange auf Entzug, ich brauch jetzt echt was. Hast du was zu verkaufen??
+I kinda like the rain... ⇒ Ich mag Regen eigentlich...
+I need access to the tunnel under Hyland Manor ⇒ Ich brauche einen Zugang zum Tunnel unter der Hyland Manor
+I say you treat these clowns to a taste of their own medicine. If you could plant a <h1>bomb</h> in that tunnel... well, safe to say they won't be a problem no more. ⇒ Ich finde, du solltest es diesen Clowns mit gleicher Münze heimzahlen. Wenn du in dem Tunnel eine <h1>Bombe</h> legen könntest... tja, dann wären die ganz sicher kein Problem mehr.
+I see him skulking around the docks at night every now and then. He needs to go. You do that for me, and I'll wire up anything you need. ⇒ Ich sehe ihn nachts ab und zu an den Docks herumschleichen. Der muss weg. Erledige das für mich, und ich verkabel dir, was immer du brauchst.
+I want to buy a sewer access key ⇒ Ich will einen Schlüssel für die Kanalisation kaufen
+I want to hire an employee ⇒ Ich will einen Mitarbeiter einstellen
+I work in agriculture ⇒ Ich bin in der Landwirtschaft
+I'd like a hair cut ⇒ Ich hätte gern einen Haarschnitt
+I'd like to apologise for the minor altercation we had earlier involving your RV. We have a rather successful operation here in Hyland Point, and we're not keen on sharing the market. ⇒ Ich möchte mich für den kleinen Zwischenfall mit deinem Wohnmobil entschuldigen. Wir betreiben hier in Hyland Point ein recht erfolgreiches Geschäft und teilen den Markt nicht gern.
+I'd like to browse your stock ⇒ Ich würde mir gern dein Sortiment ansehen
+I'd like to buy a skateboard ⇒ Ich möchte ein Skateboard kaufen
+I'd like to buy the room ⇒ Ich möchte das Zimmer kaufen
+I'd like to get a tattoo ⇒ Ich hätte gern ein Tattoo
+I'd like to pawn something ⇒ Ich möchte etwas verpfänden
+I'd like to purchase a business ⇒ Ich möchte ein Geschäft kaufen
+I'd like to purchase a property ⇒ Ich möchte eine Immobilie kaufen
+I'd like to purchase a vehicle ⇒ Ich möchte ein Fahrzeug kaufen
+I'd like to purchase something ⇒ Ich möchte etwas kaufen
+I'd like to rent a room ⇒ Ich möchte ein Zimmer mieten
+I'll be done shortly ⇒ Ich bin gleich fertig
+I'll think about it ⇒ Ich überleg es mir
+I'm Dan, I run this here hardware store. What line of work are you in? ⇒ Ich bin Dan, mir gehört der Baumarkt hier. Und was machst du so beruflich?
+I'm a man of God, my friend. "Thou shalt not kill" - Exodus 20:13 ⇒ Ich bin ein Mann Gottes, mein Freund. "Du sollst nicht töten", 2. Mose 20,13
+I'm done with you. No deal. ⇒ Mit dir bin ich fertig. Kein Deal.
+I'm feining for something! You got anything I can buy?? ⇒ Ich brauch dringend was! Hast du was zu verkaufen??
+I'm gonna beat your ass! ⇒ Ich polier dir die Fresse!
+I'm good ⇒ Passt schon
+I'm good thanks ⇒ Nein danke, passt schon
+I'm good thanks man ⇒ Nein danke, Mann, passt schon
+I'm here for Nelson's package ⇒ Ich bin wegen Nelsons Paket hier
+I'm looking for some weaponry. ⇒ Ich suche Waffen.
+I'm now doing deliveries. Place an order through the deliveries app and I'll get it to your door as quick as I can. ⇒ Ich liefere jetzt auch. Bestell über die Liefer-App, und ich bring es dir so schnell wie möglich vor die Tür.
+I've got a couple spare keys lying around, but you really shouldn't be down there unless you're on official city business... ⇒ Ich hab ein paar Ersatzschlüssel herumliegen, aber da unten hast du eigentlich nichts verloren, außer du bist im Auftrag der Stadt unterwegs...
+I've got some business with some fellas staying down at the motel, tell them you're here for Nelson's package. No need to pay for anything. ⇒ Ich hab was mit ein paar Jungs laufen, die unten im Motel wohnen. Sag ihnen, du holst Nelsons Paket ab. Zahlen musst du nichts.
+I've got what you asked for. ⇒ Ich hab, was du wolltest.
+If a customer rejects a sample, you'll have to wait until <h1>tomorrow</h> before you can give them another. ⇒ Lehnt ein Kunde eine Probe ab, musst du bis <h1>morgen</h> warten, bevor du ihm wieder eine geben kannst.
+If enabled, the product mixing algorithm \nwill be randomized using this save file's seed. \nThis will not affect your existing mixes. ⇒ Ist das an, richten sich die Mischergebnisse\nnach dem Startwert dieses Spielstands.\nDeine vorhandenen Mischungen bleiben, wie sie sind.
+If memory serves, I've got some cash stashed out there. It ain't much, but it'll be enough to get you back on your feet. ⇒ Wenn ich mich recht erinnere, hab ich da draußen noch etwas Geld versteckt. Viel ist es nicht, aber es reicht, damit du wieder auf die Beine kommst.
+If you die in singleplayer, you'll go back to your last save. If you die in multiplayer, you'll pay an expensive visit to the medical clinic. ⇒ Stirbst du im Einzelspiel, geht es beim letzten Spielstand weiter. Stirbst du im Mehrspieler, zahlst du einen teuren Besuch in der Klinik.
+If you want to convert more cash to online balance, you're gonna need to start <h1>laundering</h>. ⇒ Wenn du mehr Bargeld aufs Konto bringen willst, musst du mit <h1>Geldwäsche</h> anfangen.
+If you want to drive through here, I'll need to search your vehicle. ⇒ Wenn du hier durchfahren willst, muss ich dein Fahrzeug durchsuchen.
+If you're heading in to town for some deals, would you mind grabbing something for me? ⇒ Wenn du für ein paar Deals in die Stadt fährst, könntest du mir was mitbringen?
+If you're in need of some pseudo, I'm your gal. Send me a message and we'll figure something out ⇒ Wenn du Pseudo brauchst, bin ich die Richtige. Schreib mir, dann finden wir eine Lösung
+If you're lookin' to pick up any supplies for yourself, just throw 'em on my tab. ⇒ Wenn du für dich selbst was brauchst, lass es einfach bei mir anschreiben.
+If you're looking to get real serious, I can deliver seeds straight to any of your properties. Just use your deliveries app to place an order, and I'll get it to you in no time. ⇒ Wenn du richtig groß einsteigen willst: Ich liefere Samen direkt zu jeder deiner Immobilien. Bestell einfach über deine Liefer-App, und ich bring sie dir im Handumdrehen.
+If you're needing to order larger quantities of supplies, you can now organize an in-person meeting with me. Just send me a text. ⇒ Wenn du größere Mengen brauchst, kannst du jetzt ein persönliches Treffen mit mir ausmachen. Schreib mir einfach.
+If you're not working with us, then you're against us. You're going to regret coming to this town... ⇒ Wer nicht mit uns arbeitet, ist gegen uns. Du wirst es bereuen, in diese Stadt gekommen zu sein...
+If you're wanting to get into the art of cultivating magic mushrooms, you're in luck! ⇒ Wenn du dich in der Kunst der Zauberpilzzucht versuchen willst, hast du Glück!
+If you've recently been searched at a checkpoint, you're free to pass through that checkpoint multiple times without another search. ⇒ Wurdest du an einem Kontrollpunkt gerade erst durchsucht, kannst du dort mehrmals durch, ohne noch einmal durchsucht zu werden.
+Imbues a bioluminescence on the user. ⇒ Lässt den Konsumenten von innen leuchten.
+Improvised yet powerful explosive device. ⇒ Selbst gebauter, aber starker Sprengsatz.
+In front of motel ⇒ Vor dem Motel
+In return, we will not blow up any more of your property, and will not harass you in any way. You're free to continue operating in your corner of the market, as long as you uphold your end of the deal. ⇒ Im Gegenzug sprengen wir nichts mehr von deinem Besitz und lassen dich in Ruhe. In deiner Ecke des Marktes kannst du weitermachen, solange du deinen Teil der Abmachung einhältst.
+In the west construction site ⇒ Auf der westlichen Baustelle
+Increases the size of the user's head. ⇒ Lässt den Kopf des Konsumenten wachsen.
+Increases the users energy. ⇒ Gibt dem Konsumenten mehr Energie.
+Induces a slight calmness in the user. ⇒ Macht den Konsumenten etwas ruhiger.
+Induces hallucinations and unpredictable behaviour in the user. ⇒ Löst beim Konsumenten Halluzinationen und unberechenbares Verhalten aus.
+Induces heavy sleepiness in the user. ⇒ Macht den Konsumenten sehr schläfrig.
+Induces mild euphoric in the user. ⇒ Versetzt den Konsumenten in leichte Euphorie.
+Induces paranoia in the user. ⇒ Macht den Konsumenten paranoid.
+Industrial brick press used to squish stuff into bricks. ⇒ Industriepresse, die Zeug zu Blöcken quetscht.
+Industrial cauldron used for boiling a lot of stuff at once. ⇒ Industriekessel, in dem man viel auf einmal kocht.
+Instantly advances the plant's growth, but reduces its quality. ⇒ Lässt die Pflanze sofort ein Stück wachsen, senkt aber ihre Qualität.
+Inverts the user's gender. ⇒ Kehrt das Geschlecht des Konsumenten um.
+Inverts the user's skin color. ⇒ Kehrt die Hautfarbe des Konsumenten um.
+Investigate the explosion ⇒ Sieh nach, was da explodiert ist
+It is up the stairs behind my restaurant! Go around back and you'll see. ⇒ Es ist die Treppe hinter meinem Restaurant hinauf! Geh hintenrum, dann siehst du es.
+It recently suffered some minor damage - a gas leak, or electrical fault, or something like that. But it's undergone a full renovation and is in pristine condition ready for a new owner! ⇒ Sie hat kürzlich einen kleinen Schaden abbekommen, ein Gasleck oder ein Kurzschluss oder so was. Aber sie wurde komplett renoviert und wartet in tadellosem Zustand auf einen neuen Besitzer!
+It smells as good as it looks! ⇒ Das riecht so gut, wie es aussieht!
+It's a T-shirt. ⇒ Das ist ein T-Shirt.
+It's already paid for ⇒ Ist schon bezahlt
+It's always nice to help a friend in need. ⇒ Einem Freund in Not hilft man doch gern.
+It's stylish AND functional! ⇒ Schick UND praktisch!
+It's the big brick building behind the liquor store. Head down there and see if you can mosey your way in. Just keep in mind they'll only let you in once you've built a solid rep for yourself. ⇒ Das ist der große Backsteinbau hinter dem Spirituosenladen. Geh hin und schau, ob du dich reinmogeln kannst. Aber denk dran: Rein lassen sie dich erst, wenn du dir einen ordentlichen Ruf erarbeitet hast.
+I’ve heard you’re in some trouble. Best not to talk over your mobile phone. Go find a payphone.\n- U.N. ⇒ Hab gehört, du hast Ärger. Besser nicht übers Handy reden. Such eine Telefonzelle.\n- U.N.
+Jacket with an upturned collar. ⇒ Jacke mit hochgestelltem Kragen.
+Jerry can full of gasoline. ⇒ Kanister voll Benzin.
+Jesus christ! ⇒ Herrgott noch mal!
+Just send me a text if you'd like to meet. ⇒ Schreib mir einfach, wenn du dich treffen willst.
+Just what we needed! ⇒ Genau das hat uns gefehlt!
+Keep trying different mix recipes, and you'll be able to make some seriously valuable product. ⇒ Probier immer neue Mischrezepte aus, dann stellst du bald richtig wertvolle Ware her.
+Keeping it Fresh ⇒ Sauber bleiben
+Keyboard and Mouse ⇒ Tastatur und Maus
+Kill the thief who keeps stealing Stan's supplies. He is often seen at the docks at night. ⇒ Töte den Dieb, der ständig Stans Vorräte klaut. Er wird nachts oft an den Docks gesehen.
+Kyle and Austin's House ⇒ Haus von Kyle und Austin
+Large metal storage closet with lots of item slots. ⇒ Großer Metallschrank mit vielen Fächern.
+Large multi-tier storage rack with lots of item slots. ⇒ Großes Regal mit mehreren Böden und vielen Fächern.
+Laundering involves using a legal business to conceal the origin of your less-than-legal cash. ⇒ Bei der Geldwäsche verschleierst du über ein legales Geschäft, woher dein nicht ganz so legales Bargeld stammt.
+Learn how to grow magic mushrooms. ⇒ Lerne, Zauberpilze zu züchten.
+Learn how to manage botanists. ⇒ Lerne, Gärtner zu führen.
+Learn how to manage chemists. ⇒ Lerne, Chemiker zu führen.
+Learn how to manage cleaners. ⇒ Lerne, Putzkräfte zu führen.
+Learn how to manage packagers. ⇒ Lerne, Packer zu führen.
+Learn the basics of growing and selling weed. ⇒ Lerne die Grundlagen von Grasanbau und Verkauf.
+Lemme think... ⇒ Lass mich überlegen...
+Let me think... ⇒ Lass mich überlegen...
+Let me try... ⇒ Lass mich mal...
+Let's say, <color=blue>20 grams of the white stuff</color>. Pure - no additives or shit. You bring me that, and you've got your RDX. ⇒ Sagen wir, <color=blue>20 Gramm von dem weißen Zeug</color>. Rein, ohne Zusätze oder so einen Scheiß. Bring mir das, und du kriegst dein RDX.
+Let's see... ⇒ Mal sehen...
+Let's set up another OG Kush plant. We've got the seed, now we just need a pot, suspension rack, grow light, and some soil. ⇒ Setzen wir noch eine OG-Kush-Pflanze an. Den Samen haben wir, jetzt brauchen wir nur noch Topf, Hängegestell, Pflanzenlampe und etwas Erde.
+Lets get this over with ⇒ Bringen wir es hinter uns
+Like meth except legal. Used to stimulate cognition. ⇒ Wie Meth, nur legal. Regt das Denken an.
+List OG Kush for sale in the product manager app ⇒ Biete OG Kush in der Produktverwaltung zum Verkauf an
+List for sale ⇒ Zum Verkauf anbieten
+Long tubular fabric. A truly racy garment if you're Mormon. ⇒ Langer Stoffschlauch. Für Mormonen ein wirklich gewagtes Kleidungsstück.
+Long-lasting soil that survives multiple plantings before expiring. ⇒ Langlebige Erde, die mehrere Aussaaten übersteht, bevor sie verbraucht ist.
+Looks like you're diversifying your product range - good idea. Just remember to list your new product for sale in the <h1>product manager app</h>. ⇒ Sieht aus, als würdest du dein Sortiment erweitern. Gute Idee. Denk nur dran, dein neues Produkt in der <h1>Produktverwaltung</h> zum Verkauf anzubieten.
+Looks like you're gonna need somewhere low-key to stay for a while. Head over to the <h1>motel</h> and ask about getting a room. ⇒ Sieht aus, als bräuchtest du für eine Weile eine unauffällige Bleibe. Geh rüber zum <h1>Motel</h> und frag nach einem Zimmer.
+Looks like you've reached your <h1>weekly deposit limit...</h> To avoid arousing suspicion, you can only deposit so much cash each week via ATMs. ⇒ Sieht aus, als hättest du deine <h1>Einzahlgrenze für diese Woche</h> erreicht. Damit du nicht auffällst, kannst du pro Woche nur begrenzt Bargeld am Automaten einzahlen.
+Lovely weather, huh? ⇒ Herrliches Wetter, was?
+Low-quality pseudoephedrine in tablet form. A common precursor for meth. ⇒ Minderwertiges Pseudoephedrin in Tablettenform. Ein gängiger Grundstoff für Meth.
+Low-weight plastic skateboard with increased jump height. ⇒ Leichtes Skateboard aus Kunststoff, mit dem du höher springst.
+Lucky for you, he's been good on his word so far. But you let him know he better close that tab real soon... ⇒ Dein Glück, dass er bisher Wort gehalten hat. Aber richte ihm aus, dass er seine Rechnung besser ganz bald begleicht...
+Magazine for the M1911 handgun. ⇒ Magazin für die Pistole M1911.
+Make sure you are providing the right quality product to your dealers for their assigned customers. ⇒ Achte darauf, dass deine Dealer Ware in der Qualität bekommen, die ihre Kunden erwarten.
+Makes the user hungry. ⇒ Macht den Konsumenten hungrig.
+Makes the user unbearably smelly. ⇒ Lässt den Konsumenten unerträglich stinken.
+Making the Rounds ⇒ Die Runde machen
+Man, I'm aight... ⇒ Mann, mir geht es gut...
+Man, it's rainy as hell ⇒ Mann, das schüttet wie aus Eimern
+Many different items can be used as a mixer. Consider buying a few different mixing ingredients for experimenting. ⇒ Vieles taugt als Mischzutat. Kauf dir am besten ein paar verschiedene zum Ausprobieren.
+Maybe I wasn't clear - you WILL be working with us. And if you don't, we're going to make your life very, very difficult. Is that clear? ⇒ Vielleicht hab ich mich nicht klar ausgedrückt: Du WIRST mit uns arbeiten. Und wenn nicht, machen wir dir das Leben sehr, sehr schwer. Ist das klar?
+Medium metal storage closet with a decent number of item slots. ⇒ Mittelgroßer Metallschrank mit ordentlich vielen Fächern.
+Medium multi-tier storage rack with a decent number of item slots. ⇒ Mittelgroßes Regal mit mehreren Böden und ordentlich vielen Fächern.
+Meet the stranger at the parking lot next to Taco Ticklers ⇒ Triff den Fremden auf dem Parkplatz neben Taco Ticklers
+Melee weapons - blunt and sharp, and of course, firearms. Ammo too. I get more stuff in stock every now and then. ⇒ Nahkampfwaffen, stumpf und scharf, und natürlich Schusswaffen. Munition auch. Ab und zu kommt neue Ware rein.
+Metal bat made for whacking baseballs, but also works pretty well as a blunt weapon. ⇒ Metallschläger für Baseball, taugt aber auch ganz gut als Schlagwaffe.
+Metal cabinet for storing documents in. ⇒ Metallschrank für Unterlagen.
+Metal trash can you can place trash in. ⇒ Mülleimer aus Metall, in den du Müll werfen kannst.
+Methamphetamine in liquid form. Use a lab oven to bake it into solid form. ⇒ Flüssiges Methamphetamin. Back es im Laborofen fest.
+Mild over-the-counter painkiller. ⇒ Leichtes, rezeptfreies Schmerzmittel.
+Minimalist lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff. ⇒ Schlichte Lampe für die Wand. Pflanzen wachsen davon nicht, aber man sieht prima damit.
+Mist your growing mushrooms with a spray bottle to keep them hydrated. You'll also need to keep them cool with an AC unit. After a little while, they'll be ready to harvest! ⇒ Besprüh deine wachsenden Pilze mit einer Sprühflasche, damit sie feucht bleiben. Außerdem musst du sie mit einem Klimagerät kühl halten. Nach einer Weile kannst du ernten!
+Mix a strain worth at least $60 ⇒ Misch eine Sorte, die mindestens $60 wert ist
+Mix the shroom spawn into a mushroom bed ⇒ Misch die Pilzbrut in ein Pilzbeet
+Mmm not bad at all... I'll message you ⇒ Mmm, gar nicht übel... Ich schreib dir
+Mmm not bad... I'll message you ⇒ Mmm, nicht übel... Ich schreib dir
+Mmm... fine. ⇒ Mmm... na gut.
+Morning bud, come talk to me after you've got everything done in the RV. ⇒ Morgen, Kleiner. Komm zu mir, wenn du im Wohnmobil alles erledigt hast.
+Morning buddy, lovely day ain't it? ⇒ Morgen, Kumpel. Schöner Tag, was?
+Morning mate, what can I get ya? ⇒ Morgen, was darf es sein?
+Most plants will grow faster in warm temperatures. ⇒ Die meisten Pflanzen wachsen in der Wärme schneller.
+Move the grow tents and packaging station to the new room ⇒ Bring die Growzelte und die Verpackungsstation ins neue Zimmer
+Much appreciated. ⇒ Vielen Dank.
+Must-have for an aspiring kingpin. ⇒ Ein Muss für jeden angehenden Drogenboss.
+My assigned pots must have a selected seed so I know what to plant in each pot. ⇒ Für meine Töpfe muss ein Samen festgelegt sein, damit ich weiß, was ich wo pflanzen soll.
+My friend Albert can hook you up with weed seeds. I've passed your number on to him. ⇒ Mein Freund Albert kann dir Grassamen besorgen. Ich hab ihm deine Nummer gegeben.
+My friend Phil can hook you up with supplies to grow <color=blue>shrooms</color>. I've passed your number on to him. ⇒ Mein Freund Phil kann dir alles für die Zucht von <color=blue>Pilzen</color> besorgen. Ich hab ihm deine Nummer gegeben.
+Nah I'm good dog ⇒ Nee, passt schon, Digga
+Nah man this Isn't what I asked for... ⇒ Nee, Mann, das hab ich nicht bestellt...
+Nah, not for me dog ⇒ Nee, nichts für mich, Digga
+Nah, too high. ⇒ Nee, zu teuer.
+Need some extra cash? Grab some trash and take it to a 'Trash for Cash' machine. ⇒ Du brauchst etwas Geld nebenbei? Sammel Müll und bring ihn zu einem Automaten "Trash for Cash".
+Need something? ⇒ Brauchst du was?
+Need to hide from the authorities? Try a bush, dumpster, or large tree, ⇒ Du musst dich vor der Polizei verstecken? Versuch es mit einem Busch, einem Müllcontainer oder einem großen Baum.
+Needin' the Green ⇒ Grünzeug gesucht
+Nevermind man, this isnt what I wanted ⇒ Vergiss es, Mann, das wollte ich nicht
+New Customer Unlocked! ⇒ Neuer Kunde freigeschaltet!
+Next to Bud's Bar ⇒ Neben Bud's Bar
+Next to Medical Center ⇒ Neben der Klinik
+Next to barbershop ⇒ Neben dem Friseur
+Next to parking garage ⇒ Neben dem Parkhaus
+Next to the courthouse ⇒ Neben dem Gericht
+Next to the destroyed RV ⇒ Neben dem zerstörten Wohnmobil
+Next to the mayor's house ⇒ Neben dem Haus des Bürgermeisters
+Next to the statue in the west park ⇒ Neben der Statue im Westpark
+No can do, buddy. ⇒ Geht nicht, Kumpel.
+No issues. ⇒ Alles in Ordnung.
+No it ain't. In fact, ol' Nellie already owes us some serious cash... ⇒ Nein, ist es nicht. Der alte Nellie schuldet uns nämlich schon einen ordentlichen Batzen...
+No problem homie, see ya later. ⇒ Kein Ding, Digga, bis später.
+No thank you ⇒ Nein danke
+No thanks dude. I'll just look elsewhere ⇒ Nein danke, Alter. Ich such woanders
+No thanks. I'll just look elsewhere ⇒ Nein danke. Ich such woanders
+No thanks... ⇒ Nein danke...
+No way dog! I'm calling the cops ⇒ Auf keinen Fall, Digga! Ich ruf die Bullen
+No way! I'm calling the cops ⇒ Auf keinen Fall! Ich ruf die Bullen
+No way!! ⇒ Auf keinen Fall!!
+No worries, here you are. ⇒ Kein Problem, bitte sehr.
+Not actually shaped like a bucket. ⇒ Sieht gar nicht aus wie ein Eimer.
+Not again... ⇒ Nicht schon wieder...
+Not bad... I'll message you ⇒ Nicht übel... Ich schreib dir
+Not gonna happen brody. I'll get it somewhere else ⇒ Vergiss es, Brudi. Das hol ich mir woanders
+Not gonna happen!! I'll get it somewhere else bitch ⇒ Vergiss es!! Das hol ich mir woanders, du Penner
+Not gonna happen. ⇒ Vergiss es.
+Not gonna happen. I'll get it somewhere else ⇒ Vergiss es. Das hol ich mir woanders
+Not too bad, I'll message you some time ⇒ Gar nicht so übel, ich schreib dir mal
+Not what I asked for. The deal is off. ⇒ Das hab ich nicht bestellt. Der Deal ist geplatzt.
+Not what I like ⇒ Nicht mein Ding
+Not what I like, sorry ⇒ Nicht mein Ding, sorry
+OK FINE! What time???? ⇒ NA GUT! Wann????
+ON YOUR FEET, SAMURAI! ⇒ AUF DIE BEINE, SAMURAI!
+Offer a free sample to a potential customer ⇒ Biete einem möglichen Kunden eine Gratisprobe an
+Oh aight... ⇒ Ach so, okay...
+Oh ain't that nice, I always fancied a bit of gardening myself. Here's some SpeedGrow on the house. Welcome to Hyland Point. ⇒ Ach wie schön, ein bisschen Gärtnern hat mir selbst schon immer gefallen. Hier, etwas SpeedGrow aufs Haus. Willkommen in Hyland Point.
+Oh crap! ⇒ Ach du Kacke!
+Oh damn, I need me more of that. I'll text you ⇒ Oh verdammt, davon brauch ich mehr. Ich schreib dir
+Oh fuck! ⇒ Oh fuck!
+Oh no! ⇒ Oh nein!
+Oh okay, I'll be here if you change your mind. ⇒ Oh, okay. Ich bin hier, falls du es dir anders überlegst.
+Oh okay... I'll finish my current task and leave after that. Are you sure you want me to stop working for you? ⇒ Oh, okay... Ich mach meine Aufgabe noch fertig und gehe dann. Willst du wirklich, dass ich nicht mehr für dich arbeite?
+Oh shit that's good stuff homie, I'll text you ⇒ Oh Scheiße, das ist gutes Zeug, Digga. Ich schreib dir
+Oh shit! ⇒ Oh Scheiße!
+Oh sorry partner, didn't mean to pry. I'll let you be on your way... ⇒ Oh, sorry, Partner, ich wollte nicht neugierig sein. Dann will ich dich nicht aufhalten...
+Oh very nice! You'll be hearing from me ⇒ Oh, sehr schön! Du hörst von mir
+Oh yeah, boss man told me about you. Come in. ⇒ Ach ja, der Boss hat von dir erzählt. Komm rein.
+Oh yeah, boss man told me about you. You can come in, but you'll have to wait until 6PM. ⇒ Ach ja, der Boss hat von dir erzählt. Du darfst rein, aber erst ab 18 Uhr.
+Oh yeah? And you gonna pay for it? ⇒ Ach ja? Und zahlst du auch dafür?
+Oh yeah? Eh don't worry about 'em. I'll settle with them soon enough. Thanks for grabbing that for me. ⇒ Ach ja? Ach, mach dir wegen denen keinen Kopf. Das regel ich schon bald. Danke fürs Abholen.
+Ok bro. What time? ⇒ Okay, Bro. Wann?
+Ok fine. What time? ⇒ Okay, gut. Wann?
+Ok whatever. What time? ⇒ Okay, von mir aus. Wann?
+Ok. What time you wanna meet? ⇒ Okay. Wann wollen wir uns treffen?
+Okay - which property should I transfer to? ⇒ Okay, in welche Immobilie soll ich wechseln?
+Okay - you caught me in a generous mood. ⇒ Okay, du erwischst mich in Geberlaune.
+Okay, let me know if you change your mind. ⇒ Okay, sag Bescheid, falls du es dir anders überlegst.
+Old key used to access the sewers under Hyland Point. ⇒ Alter Schlüssel für die Kanalisation unter Hyland Point.
+Old wood with some wheels nailed to it. Not fancy, but it rolls. ⇒ Altes Holz, an das jemand Rollen genagelt hat. Nicht schick, aber es rollt.
+Old-school OG Kush. Offers a balanced, relaxing high with subtle physical effects. ⇒ OG Kush der alten Schule. Ein ausgewogenes, entspannendes High mit leichter körperlicher Wirkung.
+On the Grind ⇒ Im Hamsterrad
+On your way. ⇒ Weitergehen.
+Once you've got your shroom spawn, take it to a mushroom bed that has been filled with mushroom substrate. Mix the spawn in to start the grow process. ⇒ Sobald du deine Pilzbrut hast, bring sie zu einem Pilzbeet, das mit Pilzsubstrat gefüllt ist. Misch die Brut unter, dann beginnt das Wachstum.
+One moment bro... ⇒ Moment, Bro...
+One sec... ⇒ Sekunde...
+Oooh yeah not bad! I'll text you ⇒ Oooh ja, nicht übel! Ich schreib dir
+Open the contacts app ⇒ Öffne die Kontakte-App
+Open the map app to see your potential customers ⇒ Öffne die Karten-App, um mögliche Kunden zu sehen
+Open up your contacts app and look for a supplier in Westville. Keep unlocking customers in that region, and you'll get their attention in no time. ⇒ Öffne deine Kontakte-App und such einen Lieferanten in Westville. Schalte dort weiter Kunden frei, dann wird er schnell auf dich aufmerksam.
+Open your phone and read your messages ⇒ Öffne dein Handy und lies deine Nachrichten
+Order 1x OG Kush Seed from Albert Hoover ⇒ Bestell 1x OG-Kush-Samen bei Albert Hoover
+Organic explosive compound. Common ingredient in military-grade explosives. ⇒ Organischer Sprengstoff. Gängiger Bestandteil von militärischem Sprengstoff.
+Oscar sells special equipment and supplies. ⇒ Oscar verkauft besondere Ausrüstung und Vorräte.
+Outstanding, the property has been transferred to your name. ⇒ Ausgezeichnet, die Immobilie läuft jetzt auf deinen Namen.
+Over by the storage racks is the local <h1>merchant</h> - he'll sell you everything you need to run a proud and proper underworld empire. ⇒ Drüben bei den Regalen steht der <h1>Händler</h>. Er verkauft dir alles, was du für ein anständiges Unterwelt-Imperium brauchst.
+Package all the weed at the packaging station ⇒ Verpack das ganze Gras an der Verpackungsstation
+Package at least 3x weed ⇒ Verpack mindestens 3x Gras
+Pain reliever and mild sedative used to alleviate flu symptoms. ⇒ Schmerz- und leichtes Beruhigungsmittel gegen Grippesymptome.
+Pants that go over your shoulders. ⇒ Eine Hose, die über die Schultern geht.
+Park the car ⇒ Park das Auto
+Perfect, thank you. ⇒ Perfekt, danke.
+Piss off! ⇒ Verpiss dich!
+Place cash in the botanist's locker ⇒ Leg Bargeld in den Spind des Gärtners
+Place cash in the chemist's locker ⇒ Leg Bargeld in den Spind des Chemikers
+Place cash in the cleaner's locker ⇒ Leg Bargeld in den Spind der Putzkraft
+Place cash in the handler's locker ⇒ Leg Bargeld in den Spind des Packers
+Place lid on jar ⇒ Deckel aufs Glas setzen
+Place the grow tent and fill it with soil ⇒ Stell das Growzelt auf und füll es mit Erde
+Place the mixing station ⇒ Stell die Mischstation auf
+Place the packaging station in the motel room ⇒ Stell die Verpackungsstation im Motelzimmer auf
+Place the soil bag and seed vial in the motel room trash can ⇒ Wirf den Erdsack und das Samenröhrchen in den Mülleimer im Motelzimmer
+Plant a weed seed in the empty pot ⇒ Pflanz einen Grassamen in den leeren Topf
+Plant growth regulator (PGR) will increase the yields of your plants, at the cost of quality. ⇒ Wachstumsregler (PGR) steigert den Ertrag deiner Pflanzen, auf Kosten der Qualität.
+Plant the bomb under Hyland Manor ⇒ Leg die Bombe unter der Hyland Manor
+Plastic folding table. ⇒ Klapptisch aus Kunststoff.
+Please tell me you're ready... ⇒ Bitte sag, dass du so weit bist...
+Potent classic with intense sedating and euphoric effects. ⇒ Starker Klassiker, der heftig beruhigt und euphorisch macht.
+Potent, highly energizing strain that leaves you with a focused buzz. ⇒ Starke Sorte, die richtig Energie gibt und einen klaren Rausch hinterlässt.
+Powerful stimulant commonly snorted for a euphoric but short-lived high. ⇒ Starkes Aufputschmittel, das meist geschnupft wird. Das High ist euphorisch, aber kurz.
+Pretty good. I'll message you soon ⇒ Ziemlich gut. Ich schreib dir bald
+Provide Benji with at least 10x Weed ⇒ Gib Benji mindestens 10x Gras
+Provide a sample to Chelsey near the doctor's office ⇒ Gib Chelsey in der Nähe der Arztpraxis eine Probe
+Provides a clean surface to place product into packaging. ⇒ Eine saubere Fläche, um Ware zu verpacken.
+Provides a sterile environment to inoculate grain bags with spore syringes. ⇒ Eine sterile Umgebung, um Getreidebeutel mit Sporenspritzen zu impfen.
+Psychoactive magic mushroom. Induces strong hallucinogenic effects. ⇒ Psychoaktiver Zauberpilz. Löst starke Halluzinationen aus.
+Purchase 2x soil from the hardware store ⇒ Kauf 2x Erde im Baumarkt
+Purchase a business at Ray's Realty ⇒ Kauf ein Geschäft bei Ray's Realty
+Purchase a chemistry station from Oscar ⇒ Kauf eine Chemiestation bei Oscar
+Purchase a grain bag from Fungal Phil ⇒ Kauf einen Getreidebeutel bei Fungal Phil
+Purchase a lab oven from Oscar ⇒ Kauf einen Laborofen bei Oscar
+Purchase a mixing station and make your first custom mix. ⇒ Kauf eine Mischstation und stell deine erste eigene Mischung her.
+Purchase a mixing station from the hardware store ⇒ Kauf eine Mischstation im Baumarkt
+Purchase a mushroom bed from Oscar ⇒ Kauf ein Pilzbeet bei Oscar
+Purchase a mushroom spawn station from Oscar ⇒ Kauf eine Pilzbrutstation bei Oscar
+Purchase a spore syringe from Fungal Phil ⇒ Kauf eine Sporenspritze bei Fungal Phil
+Purchase acid from Oscar ⇒ Kauf Säure bei Oscar
+Purchase an AC unit from a hardware store ⇒ Kauf ein Klimagerät in einem Baumarkt
+Purchase mushroom substrate from Fungal Phil ⇒ Kauf Pilzsubstrat bei Fungal Phil
+Purchase phosphorus from Oscar ⇒ Kauf Phosphor bei Oscar
+Purchase the room above the Chinese Restaurant ⇒ Kauf das Zimmer über dem chinesischen Restaurant
+Quit it! ⇒ Lass das!
+Quit wasting my time! ⇒ Stiehl mir nicht meine Zeit!
+Rainy one, ain't it? ⇒ Ganz schön verregnet heute, was?
+Rainy one, isn't it? ⇒ Ganz schön verregnet heute, oder?
+Raw cocaine base ready to be cooked into cocaine. ⇒ Rohe Kokainbase, fertig zum Kochen von Kokain.
+Reach 'friendly' relationship status with Chloe, Ludwig, or Beth ⇒ Erreiche bei Chloe, Ludwig oder Beth die Beziehung "Freundlich"
+Read the message from the unknown contact ⇒ Lies die Nachricht des unbekannten Kontakts
+Read the note ⇒ Lies den Zettel
+Ready bro?? ⇒ Bereit, Bro??
+Ready to roll? ⇒ Kann es losgehen?
+Ready when you are ⇒ Ich bin so weit, wenn du es bist
+Ready when you are homie ⇒ Ich bin so weit, wenn du es bist, Digga
+Ready yet?? ⇒ Bist du endlich so weit??
+Recruit Benji Coleman as a dealer ⇒ Wirb Benji Coleman als Dealer an
+Recruit and manage your first dealer to handle distribution for you. ⇒ Wirb deinen ersten Dealer an und lass ihn den Verkauf für dich erledigen.
+Reduce cartel influence by unlocking customers, defeating ambushes, interrupting cartel deals, and drawing graffiti in this region. ⇒ Schwäche den Einfluss des Kartells: Schalte in dieser Region Kunden frei, wehre Überfälle ab, störe Deals des Kartells und sprüh Graffiti.
+Reduce the Benzies' influence in a region by defeating ambushes, interrupting their deals, unlocking customers, and spraying graffiti. ⇒ Schwäche den Einfluss der Benzies in einer Region: Wehre Überfälle ab, störe ihre Deals, schalte Kunden frei und sprüh Graffiti.
+Reduces the user's ability to maintain traction on the ground. ⇒ Der Konsument verliert leichter den Halt auf dem Boden.
+Refreshing can of Cuke that leaves you feeling energized. It's heaven in a can. ⇒ Erfrischende Dose Cuke, die dich mit Energie auflädt. Der Himmel in der Dose.
+Regal elegance on a budget. ⇒ Königliche Eleganz für kleines Geld.
+Remember to list your new product for sale in the <h1>product manager app</h>. ⇒ Denk dran, dein neues Produkt in der <h1>Produktverwaltung</h> zum Verkauf anzubieten.
+Rent a motel room ⇒ Miete ein Motelzimmer
+Resisting arrest will result in law enforcement utilizing tasers. Continue to resist, and they'll eventually switch to lethal weapons. ⇒ Wehrst du dich gegen die Festnahme, setzt die Polizei Taser ein. Wehrst du dich weiter, greift sie irgendwann zu tödlichen Waffen.
+Respond to your customers in the messages app ⇒ Antworte deinen Kunden in der Nachrichten-App
+Results in immediate weight gain. ⇒ Der Konsument nimmt sofort zu.
+Return to Uncle Nelson ⇒ Geh zurück zu Onkel Nelson
+Right on. ⇒ Alles klar.
+Rise and shine, buddy. Looks like those plants are coming along nicely, though they won't be ready for harvest until later today. ⇒ Raus aus den Federn, Kumpel. Die Pflanzen machen sich gut, erntereif sind sie aber erst im Laufe des Tages.
